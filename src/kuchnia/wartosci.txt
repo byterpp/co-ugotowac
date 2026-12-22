@@ -1,0 +1,247 @@
+# Zrobione przez narzedzia/wartosci.py, nie poprawiać ręcznie. W 100 g produktu surowego, część jadalna.
+# Węglowodany bez błonnika, jak na polskich etykietach. Sól to sód razy 2,5.
+# nazwa@odmiana | kcal białko tłuszcz węglowodany sól | g w 1 ml | waga sztuki i innych miar | część jadalna | źródło
+sól | 0 0 0 0 97 | 1.2 |  | 1 | USDA 173468: Salt, table
+~pieprz | 251 10.4 3.26 38.7 0.05 | 0.46 |  | 1 | USDA 170931: Spices, pepper, black
+olej lub oliwa | 884 0 100 0 0 | 0.92 |  | 1 | USDA 172336: Oil, canola
+cukier | 387 0 0 100 0.0025 | 0.85 | kostka 4 | 1 | USDA 169655: Sugars, granulated
+~papryka w proszku | 282 14.1 12.9 19.1 0.17 | 0.46 |  | 1 | USDA 171329: Spices, paprika
+~oregano | 265 9 4.28 26.4 0.0625 | 0.2 |  | 1 | USDA 171328: Spices, oregano, dried
+~majeranek | 271 12.7 7.04 20.3 0.1925 | 0.12 |  | 1 | USDA 170928: Spices, marjoram, dried
+~liść laurowy | 313 7.61 8.36 48.7 0.0575 | 0.12 | szt 0.2, lisc 0.2 | 1 | USDA 170917: Spices, bay leaf
+~ziele angielskie | 263 6.09 8.69 50.5 0.1925 | 0.4 | szt 0.1, ziarno 0.1 | 1 | USDA 171315: Spices, allspice, ground
+bulion | 5 0.39 0.12 0.62 0.815 | 1 | kostka 0, szt 0 | 1 | USDA 174566: Soup, chicken broth cubes, dry, prepared with water
+~bazylia | 233 23 4.07 10.1 0.19 | 0.15 |  | 1 | USDA 171317: Spices, basil, dried
+~bazylia@swiez | 23 3.15 0.64 1.05 0.01 | 0.1 | lisc 0.5, peczek 25, galazka 2 | 1 | USDA 172232: Basil, fresh
+~tymianek | 276 9.11 7.43 26.9 0.1375 | 0.2 |  | 1 | USDA 170938: Spices, thyme, dried
+~curry | 325 14.3 14 2.6 0.13 | 0.4 |  | 1 | USDA 170924: Spices, curry powder
+~kumin | 375 17.8 22.3 33.7 0.42 | 0.4 |  | 1 | USDA 170923: Spices, cumin seed
+~kurkuma | 312 9.68 3.25 44.4 0.0675 | 0.6 |  | 1 | USDA 172231: Spices, turmeric, ground
+~cynamon | 247 3.99 1.24 27.5 0.025 | 0.52 | laska 3, szt 3 | 1 | USDA 171320: Spices, cinnamon, ground
+~gałka muszkatołowa | 525 5.84 36.3 28.5 0.04 | 0.47 |  | 1 | USDA 171326: Spices, nutmeg, ground
+~chili | 318 12 17.3 29.4 0.075 | 0.36 | szt 5 | 1 | USDA 170932: Spices, pepper, red or cayenne
+~ocet | 18 0 0 0.04 0.005 | 1 |  | 1 | USDA 172237: Vinegar, distilled
+musztarda | 60 3.74 3.34 1.83 2.75 | 1 |  | 1 | USDA 172234: Mustard, prepared, yellow
+ketchup | 101 1.04 0.1 27.1 2.268 | 1.1 |  | 1 | USDA 168556: Catsup
+majonez | 680 0.96 74.8 0.57 1.587 | 0.93 |  | 1 | USDA 171009: Salad dressing, mayonnaise, regular
+sos sojowy | 53 8.14 0.57 4.13 13.72 | 1.1 |  | 1 | USDA 174277: Soy sauce made from soy and wheat (shoyu)
+pesto | 426 5 42.4 4.44 2.495 | 1 |  | 1 | USDA 171580: Sauce, pesto, ready-to-serve, shelf stable
+miód | 304 0.3 0 82.2 0.01 | 1.4 |  | 1 | USDA 169640: Honey
+sezam | 573 17.7 49.7 11.6 0.0275 | 0.6 |  | 1 | USDA 170150: Seeds, sesame seeds, whole, dried
+mak | 525 18 41.6 8.6 0.065 | 0.58 |  | 1 | USDA 171330: Spices, poppy seed
+~rozmaryn | 331 4.88 15.2 21.5 0.125 | 0.22 | galazka 0.5 | 1 | USDA 171333: Spices, rosemary, dried
+~goździki | 274 5.97 13 31.6 0.6925 | 0.42 | szt 0.1 | 1 | USDA 171321: Spices, cloves, ground
+~kminek | 333 19.8 14.6 11.9 0.0425 | 0.44 |  | 1 | USDA 170918: Spices, caraway seed
+~mięta | 44 3.29 0.73 1.61 0.075 | 0.1 | lisc 0.3, galazka 2, peczek 25 | 1 | USDA 173475: Spearmint, fresh
+~estragon | 295 22.8 7.24 42.8 0.155 | 0.12 |  | 1 | USDA 170937: Spices, tarragon, dried
+~szałwia | 315 10.6 12.8 20.4 0.0275 | 0.14 | lisc 0.3 | 1 | USDA 170935: Spices, sage, ground
+~kolendra | 298 12.4 17.8 13.1 0.0875 | 0.35 |  | 1 | USDA 170922: Spices, coriander seed
+~lubczyk | 36 2.97 0.79 3.03 0.14 | 0.2 |  | 1 | USDA 170416: Parsley, fresh
+~cząber | 272 6.73 5.91 23 0.06 | 0.28 |  | 1 | USDA 170936: Spices, savory, ground
+~melisa | 44 3.29 0.73 1.61 0.075 | 0.1 |  | 1 | USDA 173475: Spearmint, fresh
+~zioła prowansalskie | 276 9.11 7.43 26.9 0.1375 | 0.2 |  | 1 | USDA 170938: Spices, thyme, dried
+~szafran | 310 11.4 5.85 61.5 0.37 | 0.14 |  | 1 | USDA 170934: Spices, saffron
+~kardamon | 311 10.8 6.7 40.5 0.045 | 0.4 | szt 0.2 | 1 | USDA 170919: Spices, cardamom
+cukier waniliowy | 387 0 0 100 0.0025 | 0.85 | opakowanie 16, laska 3, szt 16 | 1 | USDA 169655: Sugars, granulated
+żelatyna | 335 85.6 0.1 0 0.49 | 0.65 | opakowanie 20, listek 2 | 1 | USDA 169599: Gelatins, dry powder, unsweetened
+chrzan | 48 1.18 0.69 8 1.05 | 1 | sloik 180 | 1 | USDA 173472: Horseradish, prepared
+kapary | 23 2.36 0.86 1.69 5.875 | 0.58 | sloik 60 | 1 | USDA 172238: Capers, canned
+przyprawa warzywna | 150 8 0.5 28 56 | 0.9 | kostka 10 | 1 | typowa etykieta
+sos worcestershire | 77 0 0 19.2 3.25 | 1.1 |  | 1 | USDA 171610: Sauce, worcestershire
+tahini | 592 17.4 53 16.8 0.0875 | 1 |  | 1 | USDA 168604: Seeds, sesame butter, tahini, type of kernels unspecified
+smalec | 902 0 100 0 0 | 0.87 | kostka 200 | 1 | USDA 171401: Lard
+smalec@slonin | 632 9.25 65.7 0 0.1175 | 0.9 |  | 1 | USDA 167813: Pork, fresh, separable fat, raw
+wino | 82 0.07 0 2.6 0.0125 | 1 | kieliszek 100, butelka 750 | 1 | USDA 174837: Alcoholic beverage, wine, table, white
+piwo | 43 0.46 0 3.55 0.01 | 1 | butelka 500, puszka 500 | 1 | USDA 168746: Alcoholic beverage, beer, regular, all
+mocny alkohol | 231 0 0 0 0.0025 | 0.95 | kieliszek 40 | 1 | USDA 174818: Alcoholic beverage, distilled, vodka, 80 proof
+jajka | 143 12.6 9.51 0.72 0.355 | 1 | szt 52 | 1 | USDA 171287: Egg, whole, raw, fresh
+jajka@zolt | 322 15.9 26.5 3.59 0.12 | 1 | szt 18 | 1 | USDA 172184: Egg, yolk, raw, fresh
+jajka@bial | 52 10.9 0.17 0.73 0.415 | 1 | szt 34 | 1 | USDA 172183: Egg, white, raw, fresh
+mleko | 50 3.3 1.98 4.8 0.1175 | 1.03 |  | 1 | USDA 171267: Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D
+masło | 717 0.85 81.1 0.06 0.0275 | 0.95 | kostka 200 | 1 | USDA 173430: Butter, without salt
+masło@margaryn | 717 0.16 80.7 0.7 1.877 | 0.95 | kostka 250 | 1 | USDA 172346: Margarine, regular, 80% fat, composite, stick, with salt
+śmietana | 198 2.44 19.4 4.63 0.0775 | 1 | opakowanie 200, kubek 200 | 1 | USDA 171257: Cream, sour, cultured
+śmietanka | 292 2.17 30.9 2.96 0.085 | 1 | opakowanie 200, kubek 200 | 1 | USDA 170858: Cream, fluid, light whipping
+jogurt naturalny | 61 3.47 3.25 4.66 0.115 | 1.03 | opakowanie 180, kubek 180 | 1 | USDA 171284: Yogurt, plain, whole milk
+kefir | 43 3.79 1.02 4.77 0.1 | 1.03 |  | 1 | USDA 170904: Kefir, lowfat, plain, LIFEWAY
+ser żółty | 356 24.9 27.4 2.22 2.047 | 0.45 | plaster 20 | 1 | USDA 171241: Cheese, gouda
+mozzarella | 299 22.2 22.1 2.4 1.215 | 0.47 | szt 125, kulka 125, opakowanie 125 | 1 | USDA 170845: Cheese, mozzarella, whole milk
+feta | 265 14.2 21.5 3.88 2.85 | 0.6 | opakowanie 200, kostka 200 | 1 | USDA 173420: Cheese, feta
+parmezan | 392 35.8 25 3.22 2.95 | 0.4 |  | 1 | USDA 170848: Cheese, parmesan, hard
+ser pleśniowy | 300 19.8 24.3 0.46 2.105 | 0.6 | opakowanie 120 | 1 | USDA 172178: Cheese, camembert
+twaróg | 133 18.7 4.7 3.7 0.1 | 0.9 | kostka 250, opakowanie 250 | 1 | typowa etykieta
+serek śmietankowy | 350 6.15 34.4 5.52 0.785 | 0.97 | opakowanie 150 | 1 | USDA 173418: Cheese, cream
+kurczak | 215 18.6 15.1 0 0.175 | 1 | szt 900 | 0.7 | USDA 171447: Chicken, broilers or fryers, meat and skin, raw
+kurczak z kością | 215 18.6 15.1 0 0.175 | 1 | szt 95 | 0.68 | USDA 171447: Chicken, broilers or fryers, meat and skin, raw
+pierś z kurczaka | 120 22.5 2.62 0 0.1125 | 1 | szt 200 | 1 | USDA 171077: Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw
+indyk | 114 23.7 1.48 0.14 0.2825 | 1 | szt 1000 | 1 | USDA 171098: Turkey, whole, breast, meat only, raw
+mięso mielone | 263 16.9 21.2 0 0.14 | 1 |  | 1 | USDA 167902: Pork, fresh, ground, raw
+wieprzowina | 143 21.4 5.66 0 0.13 | 1 | plaster 120, szt 120 | 1 | USDA 168230: Pork, fresh, loin, whole, separable lean only, raw
+wieprzowina@karkow | 236 17.2 18 0 0.1625 | 1 | plaster 130, szt 130 | 1 | USDA 167843: Pork, fresh, shoulder, whole, separable lean and fat, raw
+wieprzowina@lopatk | 236 17.2 18 0 0.1625 | 1 |  | 1 | USDA 167843: Pork, fresh, shoulder, whole, separable lean and fat, raw
+wieprzowina@poledwic | 109 21 2.17 0 0.1325 | 1 | szt 400 | 1 | USDA 168249: Pork, fresh, loin, tenderloin, separable lean only, raw
+wołowina | 128 21.8 4.48 0.16 0.2 | 1 | plaster 120 | 1 | USDA 171206: Beef, chuck for stew, separable lean and fat, all grades, raw
+cielęcina | 114 21.8 2.9 0 0.2475 | 1 | plaster 120 | 1 | USDA 173826: Veal, loin, separable lean only, raw
+jagnięcina | 125 20.5 4.19 0 0.1525 | 1 |  | 1 | USDA 172486: Lamb, leg, shank half, separable lean only, trimmed to 1/4" fat, choice, raw
+królik | 136 20 5.55 0 0.1025 | 1 | szt 1100 | 0.8 | USDA 172521: Game meat, rabbit, domesticated, composite of cuts, raw
+kaczka | 404 11.5 39.3 0 0.1575 | 1 | szt 1300 | 0.6 | USDA 172408: Duck, domesticated, meat and skin, raw
+gęś | 371 15.9 33.6 0 0.1825 | 1 | szt 2000 | 0.6 | USDA 174470: Goose, domesticated, meat and skin, raw
+wątróbka | 119 16.9 4.83 0.73 0.1775 | 1 |  | 1 | USDA 171060: Chicken, liver, all classes, raw
+żeberka | 236 17.2 18 0 0.1625 | 1 |  | 0.7 | USDA 167843: Pork, fresh, shoulder, whole, separable lean and fat, raw
+boczek | 393 13.7 37.1 0 1.877 | 1 | plaster 15 | 1 | USDA 168277: Pork, cured, bacon, unprepared
+kiełbasa | 325 10.8 29.6 3.72 2.32 | 1 | szt 150, peto 300, plaster 10 | 1 | USDA 173879: Kielbasa, fully cooked, unheated
+szynka | 164 16.6 8.8 2.33 2.035 | 1 | plaster 20 | 1 | USDA 173864: Ham, sliced, regular (approximately 11% fat)
+parówki | 269 12.8 23.7 0.18 2.04 | 1 | szt 50 | 1 | USDA 172964: Frankfurter, pork
+salami | 378 21.1 31.6 0.72 4.4 | 1 | plaster 6 | 1 | USDA 174582: Salami, dry or hard, pork, beef
+tuńczyk | 128 23.6 2.97 0 0.9425 | 1 | puszka 120 | 1 | USDA 175158: Fish, tuna, white, canned in water, drained solids
+łosoś | 208 20.4 13.4 0 0.1475 | 1 | szt 150 | 1 | USDA 175167: Fish, salmon, Atlantic, farmed, raw
+łosoś@wedzon | 117 18.3 4.32 0 1.68 | 1 | plaster 20 | 1 | USDA 173687: Fish, salmon, chinook, smoked
+biała ryba | 82 17.8 0.67 0 0.135 | 1 | szt 150 | 1 | USDA 171955: Fish, cod, Atlantic, raw
+krewetki | 71 13.6 1.01 0.91 1.415 | 1 | szt 10 | 1 | USDA 174210: Crustaceans, shrimp, mixed species, raw (may contain additives to retain moisture)
+śledź | 158 18 9.04 0 0.225 | 1 | szt 80 | 1 | USDA 175116: Fish, herring, Atlantic, raw
+śledź@solon | 210 14 17 0.5 4.5 | 1 | szt 80 | 1 | typowa etykieta
+śledź@olej | 260 13 23 0.5 4 | 1 | szt 80 | 1 | typowa etykieta
+śledź@mat | 210 14 17 0.5 4.5 | 1 | szt 80 | 1 | typowa etykieta
+pstrąg | 141 19.9 6.18 0 0.1275 | 1 | szt 180 | 0.6 | USDA 173717: Fish, trout, rainbow, farmed, raw
+karp | 127 17.8 5.6 0 0.1225 | 1 | szt 900 | 0.5 | USDA 171952: Fish, carp, raw
+makrela | 205 18.6 13.9 0 0.225 | 1 | szt 200 | 0.6 | USDA 175119: Fish, mackerel, Atlantic, raw
+sardynki | 208 24.6 11.4 0 0.7675 | 1 | puszka 90, szt 12 | 1 | USDA 175139: Fish, sardine, Atlantic, canned in oil, drained solids with bone
+anchois | 210 28.9 9.71 0 9.175 | 1 | szt 4, puszka 45 | 1 | USDA 174183: Fish, anchovy, european, canned in oil, drained solids
+owoce morza | 86 11.9 2.24 3.69 0.715 | 1 |  | 1 | USDA 174216: Mollusks, mussel, blue, raw
+cebula | 40 1.1 0.1 7.64 0.01 | 0.65 | szt 110, plaster 14, peczek 80 | 0.9 | USDA 170000: Onions, raw
+~czosnek | 149 6.36 0.5 31 0.0425 | 0.6 | zabek 4, glowka 40, szt 4 | 1 | USDA 169230: Garlic, raw
+marchew | 41 0.93 0.24 6.78 0.1725 | 0.45 | szt 80, peczek 400 | 0.85 | USDA 170393: Carrots, raw
+pietruszka | 75 1.2 0.3 13.1 0.025 | 0.5 | szt 60 | 0.85 | USDA 170417: Parsnips, raw
+~natka pietruszki | 36 2.97 0.79 3.03 0.14 | 0.25 | peczek 40, galazka 1, garsc 10 | 1 | USDA 170416: Parsley, fresh
+seler | 42 1.5 0.3 7.4 0.25 | 0.6 | szt 300, plaster 40 | 0.8 | USDA 170400: Celeriac, raw
+por | 61 1.5 0.3 12.4 0.05 | 0.4 | szt 150 | 0.7 | USDA 169246: Leeks, (bulb and lower leaf-portion), raw
+włoszczyzna | 41 0.93 0.24 6.78 0.1725 | 0.5 | peczek 500, opakowanie 450, szt 500, porcja 500 | 0.8 | USDA 170393: Carrots, raw
+ziemniaki | 77 2.05 0.09 15.4 0.015 | 0.65 | szt 130 | 0.85 | USDA 170026: Potatoes, flesh and skin, raw
+pomidory | 18 0.88 0.2 2.69 0.0125 | 0.7 | szt 130, plaster 20 | 1 | USDA 170457: Tomatoes, red, ripe, raw, year round average
+pomidory z puszki | 16 0.79 0.25 1.57 0.025 | 1 | puszka 400, opakowanie 400, karton 500, sloik 500, szt 60 | 1 | USDA 170138: Tomatoes, red, ripe, canned, packed in tomato juice, no salt added
+koncentrat pomidorowy | 82 4.32 0.47 14.8 0.1475 | 1.1 | sloik 190, puszka 70, opakowanie 190 | 1 | USDA 170459: Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)
+suszone pomidory | 213 5.06 14.1 17.5 0.665 | 0.45 | szt 6, sloik 170 | 1 | USDA 169384: Tomatoes, sun-dried, packed in oil, drained
+ogórek | 15 0.65 0.11 3.13 0.005 | 0.5 | szt 180, plaster 7 | 1 | USDA 168409: Cucumber, with peel, raw
+ogórki kiszone | 11 0.33 0.2 1.06 3.025 | 0.6 | szt 70 | 1 | USDA 169379: Pickles, cucumber, sour
+papryka | 26 0.99 0.3 3.93 0.01 | 0.4 | szt 160, strak 160 | 1 | USDA 170108: Peppers, sweet, red, raw
+cukinia | 17 1.21 0.32 2.11 0.02 | 0.5 | szt 280 | 1 | USDA 169291: Squash, summer, zucchini, includes skin, raw
+bakłażan | 25 0.98 0.18 2.88 0.005 | 0.35 | szt 300 | 1 | USDA 169228: Eggplant, raw
+brokuł | 34 2.82 0.37 4.04 0.0825 | 0.35 | szt 350, glowka 350 | 0.8 | USDA 170379: Broccoli, raw
+kalafior | 25 1.92 0.28 2.97 0.075 | 0.45 | szt 600, glowka 600 | 0.7 | USDA 169986: Cauliflower, raw
+kapusta | 25 1.28 0.1 3.3 0.045 | 0.35 | szt 1200, glowka 1200, lisc 30 | 0.85 | USDA 169975: Cabbage, raw
+kapusta kiszona | 19 0.91 0.14 1.38 1.653 | 0.6 |  | 1 | USDA 169279: Sauerkraut, canned, solids and liquids
+kapusta pekińska | 16 1.2 0.2 2.03 0.0225 | 0.32 | szt 600, glowka 600 | 1 | USDA 169979: Cabbage, chinese (pe-tsai), raw
+jarmuż | 35 2.92 1.49 0.32 0.1325 | 0.09 | garsc 30, peczek 200 | 1 | USDA 168421: Kale, raw
+szpinak | 23 2.86 0.39 1.43 0.1975 | 0.13 | garsc 30, opakowanie 200, peczek 200 | 1 | USDA 168462: Spinach, raw
+sałata | 14 0.9 0.14 1.77 0.025 | 0.2 | szt 250, glowka 250, lisc 10, garsc 25, opakowanie 100 | 1 | USDA 169248: Lettuce, iceberg (includes crisphead types), raw
+pieczarki | 22 3.09 0.34 2.26 0.0125 | 0.35 | szt 18 | 1 | USDA 169251: Mushrooms, white, raw
+burak | 43 1.61 0.17 6.76 0.195 | 0.6 | szt 130, peczek 400 | 0.85 | USDA 169145: Beets, raw
+dynia | 26 1 0.1 6 0.0025 | 0.5 |  | 0.75 | USDA 168448: Pumpkin, raw
+kukurydza | 79 2.41 0.5 17.4 0.68 | 0.85 | puszka 280, szt 100, kolba 100 | 1 | USDA 168542: Corn, sweet, white, canned, vacuum pack, regular pack
+groszek | 77 5.22 0.4 9.1 0.27 | 0.57 | puszka 240, opakowanie 450 | 1 | USDA 170016: Peas, green, frozen, unprepared (Includes foods for USDA's Food Distribution Program)
+fasola | 124 7.98 1.05 16 0.5775 | 0.72 | puszka 240 | 1 | USDA 174285: Beans, kidney, red, mature seeds, canned, drained solids
+fasola@such | 333 23.4 0.85 45.1 0.04 | 0.8 |  | 1 | USDA 175202: Beans, white, mature seeds, raw
+fasolka szparagowa | 31 1.83 0.22 4.27 0.015 | 0.42 |  | 1 | USDA 169961: Beans, snap, green, raw
+ciecierzyca | 138 7.04 2.47 16.6 0.53 | 0.65 | puszka 240 | 1 | USDA 173801: Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, drained, rinsed in tap water
+ciecierzyca@such | 378 20.5 6.04 50.8 0.06 | 0.8 |  | 1 | USDA 173756: Chickpeas (garbanzo beans, bengal gram), mature seeds, raw
+soczewica | 352 24.6 1.06 52.7 0.015 | 0.8 |  | 1 | USDA 172420: Lentils, raw
+groch | 364 23.1 3.89 39.4 0.0125 | 0.8 |  | 1 | USDA 172428: Peas, green, split, mature seeds, raw
+rzodkiewki | 16 0.68 0.1 1.8 0.0975 | 0.5 | szt 10, peczek 150 | 1 | USDA 169276: Radishes, raw
+~szczypiorek | 30 3.27 0.73 1.85 0.0075 | 0.2 | peczek 25 | 1 | USDA 169994: Chives, raw
+~koperek | 43 3.46 1.12 4.92 0.1525 | 0.12 | peczek 25, galazka 1, garsc 8 | 1 | USDA 172233: Dill weed, fresh
+~imbir | 80 1.82 0.75 15.8 0.0325 | 0.4 | szt 15, kawalek 10, plaster 2 | 1 | USDA 169231: Ginger root, raw
+awokado | 160 2 14.7 1.83 0.0175 | 0.6 | szt 140 | 1 | USDA 171705: Avocados, raw, all commercial varieties
+oliwki | 116 0.84 10.9 4.44 1.837 | 0.57 | szt 4, sloik 160, puszka 160 | 1 | USDA 169094: Olives, ripe, canned (small-extra large)
+szparagi | 20 2.2 0.12 1.78 0.005 | 0.55 | szt 16, peczek 400 | 0.8 | USDA 168389: Asparagus, raw
+kalarepa | 27 1.7 0.1 2.6 0.05 | 0.55 | szt 200 | 1 | USDA 168424: Kohlrabi, raw
+~szczaw | 23 2.86 0.39 1.43 0.1975 | 0.13 | peczek 100, garsc 30 | 1 | USDA 168462: Spinach, raw
+seler naciowy | 14 0.69 0.17 1.37 0.2 | 0.45 | szt 40, lodyga 40, galazka 40 | 1 | USDA 169988: Celery, raw
+fenkuł | 31 1.24 0.2 4.2 0.13 | 0.35 | szt 230 | 1 | USDA 169385: Fennel, bulb, raw
+brukselka | 43 3.38 0.3 5.15 0.0625 | 0.37 |  | 1 | USDA 170383: Brussels sprouts, raw
+kapusta czerwona | 31 1.43 0.16 5.27 0.0675 | 0.35 | szt 1000, glowka 1000 | 0.85 | USDA 169977: Cabbage, red, raw
+cykoria | 17 0.9 0.1 0.9 0.005 | 0.4 | szt 100 | 1 | USDA 170404: Chicory, witloof, raw
+rzepa | 28 0.9 0.1 4.63 0.1675 | 0.55 | szt 150 | 1 | USDA 170465: Turnips, raw
+bób | 72 5.6 0.6 7.5 0.125 | 0.6 |  | 0.8 | USDA 170377: Broadbeans, immature seeds, raw
+kiełki | 30 3.04 0.18 4.14 0.015 | 0.4 |  | 1 | USDA 169957: Mung beans, mature seeds, sprouted, raw
+grzyby leśne | 32 1.49 0.53 3.06 0.0225 | 0.3 | szt 30 | 1 | USDA 168422: Mushrooms, Chanterelle, raw
+grzyby suszone | 296 9.58 0.99 63.9 0.0325 | 0.2 | szt 4, garsc 10, opakowanie 20 | 1 | USDA 168436: Mushrooms, shiitake, dried
+~rzeżucha | 11 2.3 0.1 0.79 0.1025 | 0.14 |  | 1 | USDA 170068: Watercress, raw
+jabłka | 48 0.27 0.13 11.5 0 | 0.5 | szt 150 | 0.8 | USDA 171689: Apples, raw, without skin
+banany | 89 1.09 0.33 20.2 0.0025 | 0.6 | szt 115 | 0.65 | USDA 173944: Bananas, raw
+~cytryna | 22 0.35 0.24 6.6 0.0025 | 1 | szt 45 | 1 | USDA 167747: Lemon juice, raw
+owoce jagodowe | 32 0.67 0.3 5.68 0.0025 | 0.6 | garsc 60, szt 12 | 1 | USDA 167762: Strawberries, raw
+owoce jagodowe@borow | 57 0.74 0.33 12.1 0.0025 | 0.6 | garsc 60 | 1 | USDA 171711: Blueberries, raw
+owoce jagodowe@malin | 52 1.2 0.65 5.4 0.0025 | 0.5 | garsc 60 | 1 | USDA 167755: Raspberries, raw
+rodzynki | 299 3.3 0.25 74.8 0.065 | 0.6 | garsc 25 | 1 | USDA 168165: Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)
+orzechy | 654 15.2 65.2 7 0.005 | 0.45 | garsc 25, szt 5 | 1 | USDA 170187: Nuts, walnuts, english
+orzechy@migdal | 579 21.2 49.9 9.1 0.0025 | 0.55 | garsc 25, szt 1.2, opakowanie 100 | 1 | USDA 170567: Nuts, almonds
+orzechy@lask | 628 15 60.8 7 0 | 0.5 | garsc 25 | 1 | USDA 170581: Nuts, hazelnuts or filberts
+pomarańcza | 47 0.94 0.12 9.4 0 | 0.75 | szt 140 | 0.7 | USDA 169097: Oranges, raw, all commercial varieties
+pomarańcza@sok | 45 0.7 0.2 10.2 0.0025 | 1 | szt 80 | 1 | USDA 169098: Orange juice, raw (Includes foods for USDA's Food Distribution Program)
+grejpfrut | 32 0.63 0.1 8.19 0 | 0.95 | szt 230 | 0.6 | USDA 173034: Grapefruit, raw, white, Florida
+śliwki | 46 0.7 0.28 10 0 | 0.68 | szt 35 | 1 | USDA 169949: Plums, raw
+suszone śliwki | 240 2.18 0.38 56.8 0.005 | 0.7 | szt 9 | 1 | USDA 168162: Plums, dried (prunes), uncooked
+gruszki | 57 0.36 0.14 12.1 0.0025 | 0.6 | szt 160 | 0.85 | USDA 169118: Pears, raw
+brzoskwinie | 39 0.91 0.25 8.04 0 | 0.65 | szt 140, puszka 480 | 0.9 | USDA 169928: Peaches, yellow, raw
+morele | 48 1.4 0.39 9.1 0.0025 | 0.65 | szt 35 | 1 | USDA 171697: Apricots, raw
+suszone morele | 241 3.39 0.51 55.3 0.025 | 0.55 | szt 7 | 1 | USDA 173941: Apricots, dried, sulfured, uncooked
+winogrona | 69 0.72 0.16 17.2 0.005 | 0.64 | szt 5, kisc 300 | 1 | USDA 174683: Grapes, red or green (European type, such as Thompson seedless), raw
+wiśnie | 50 1 0.3 10.6 0.0075 | 0.65 | szt 5 | 0.9 | USDA 173954: Cherries, sour, red, raw
+porzeczki | 56 1.4 0.2 9.5 0.0025 | 0.47 |  | 1 | USDA 173964: Currants, red and white, raw
+agrest | 44 0.88 0.58 5.9 0.0025 | 0.63 |  | 1 | USDA 173030: Gooseberries, raw
+żurawina | 46 0.46 0.13 8.4 0.005 | 0.42 |  | 1 | USDA 171722: Cranberries, raw
+ananas | 50 0.54 0.12 11.7 0.0025 | 0.7 | szt 900, plaster 80, puszka 340 | 0.55 | USDA 169124: Pineapple, raw, all varieties
+kiwi | 61 1.14 0.52 11.7 0.0075 | 0.75 | szt 75 | 1 | USDA 168153: Kiwifruit, green, raw
+mango | 60 0.82 0.38 13.4 0.0025 | 0.7 | szt 220 | 0.7 | USDA 169910: Mangos, raw
+melon | 34 0.84 0.19 7.26 0.04 | 0.68 | szt 800 | 0.6 | USDA 169092: Melons, cantaloupe, raw
+arbuz | 30 0.61 0.15 7.15 0.0025 | 0.64 |  | 0.6 | USDA 167765: Watermelon, raw
+granat | 83 1.67 1.17 14.7 0.0075 | 0.7 | szt 170 | 0.55 | USDA 169134: Pomegranates, raw
+figi | 74 0.75 0.3 16.3 0.0025 | 0.6 | szt 45 | 1 | USDA 173021: Figs, raw
+figi@susz | 249 3.3 0.93 54.1 0.025 | 0.6 | szt 9 | 1 | USDA 174665: Figs, dried, uncooked
+daktyle | 282 2.45 0.39 67 0.005 | 0.6 | szt 8 | 1 | USDA 171726: Dates, deglet noor
+rabarbar | 21 0.9 0.2 2.74 0.01 | 0.5 | szt 60, lodyga 60 | 1 | USDA 167758: Rhubarb, raw
+wiórki kokosowe | 660 6.88 64.5 7.3 0.0925 | 0.35 | opakowanie 100 | 1 | USDA 170170: Nuts, coconut meat, dried (desiccated), not sweetened
+pestki | 584 20.8 51.5 11.4 0.0225 | 0.58 | garsc 25 | 1 | USDA 170562: Seeds, sunflower seed kernels, dried
+makaron | 371 13 1.51 71.5 0.015 | 0.4 | opakowanie 400, garsc 40 | 1 | USDA 169736: Pasta, dry, enriched
+makaron@ugotowan | 158 5.8 0.93 29.1 0.0025 | 0.55 |  | 1 | USDA 169737: Pasta, cooked, enriched, without added salt
+ryż | 365 7.13 0.66 78.7 0.0125 | 0.78 | torebka 100, opakowanie 100 | 1 | USDA 168877: Rice, white, long-grain, regular, raw, enriched
+ryż@ugotowan | 130 2.69 0.28 27.8 0.0025 | 0.65 |  | 1 | USDA 168878: Rice, white, long-grain, regular, enriched, cooked
+kasza gryczana | 346 11.7 2.71 64.7 0.0275 | 0.7 | torebka 100 | 1 | USDA 170685: Buckwheat groats, roasted, dry
+kasza jęczmienna | 352 9.91 1.16 62.1 0.0225 | 0.8 | torebka 100 | 1 | USDA 170284: Barley, pearled, raw
+kasza jaglana | 378 11 4.22 64.3 0.0125 | 0.8 | torebka 100 | 1 | USDA 169702: Millet, raw
+kasza manna | 360 12.7 1.05 68.9 0.0025 | 0.7 |  | 1 | USDA 169715: Semolina, enriched
+kuskus | 376 12.8 0.64 72.4 0.025 | 0.7 |  | 1 | USDA 169699: Couscous, dry
+bulgur | 342 12.3 1.33 63.4 0.0425 | 0.65 |  | 1 | USDA 170688: Bulgur, dry
+płatki owsiane | 371 13.7 6.87 58.8 0.0075 | 0.4 |  | 1 | USDA 172989: Cereals, QUAKER, Quick Oats, Dry
+mąka ziemniaczana | 381 0.26 0.05 90.4 0.0225 | 0.65 |  | 1 | USDA 169698: Cornstarch
+mąka | 364 10.3 0.98 73.6 0.005 | 0.6 |  | 1 | USDA 168894: Wheat flour, white, all-purpose, enriched, bleached
+bułka tarta | 395 13.4 5.3 67.5 1.83 | 0.5 |  | 1 | USDA 174928: Bread, crumbs, dry, grated, plain
+chleb | 259 8.5 3.3 42.5 1.508 | 0.3 | kromka 35, szt 35, bochenek 500, plaster 35 | 1 | USDA 172684: Bread, rye
+bułki | 277 8.6 4.3 47 1.435 | 0.3 | szt 60 | 1 | USDA 172795: Rolls, french
+tortilla | 297 8.01 7.58 46.9 1.855 | 1 | szt 60 | 1 | USDA 167535: Tortillas, ready-to-bake or -fry, flour, shelf stable
+ciasto francuskie | 551 7.3 38.1 43.6 0.6225 | 1 | opakowanie 275, plat 275, szt 275 | 1 | USDA 172790: Puff pastry, frozen, ready-to-bake
+drożdże | 325 40.4 7.61 14.3 0.1275 | 0.65 | opakowanie 7 | 1 | USDA 175043: Leavening agents, yeast, baker's, active dry
+drożdże@swiez | 105 8.4 1.9 10 0.075 | 1 | kostka 100 | 1 | USDA 175042: Leavening agents, yeast, baker's, compressed
+proszek do pieczenia | 53 0 0 27.5 26.5 | 0.9 | opakowanie 15 | 1 | USDA 172803: Leavening agents, baking powder, double-acting, sodium aluminum sulfate
+soda | 0 0 0 0 68.5 | 0.9 |  | 1 | USDA 175040: Leavening agents, baking soda
+kakao | 228 19.6 13.7 20.9 0.0525 | 0.36 |  | 1 | USDA 169593: Cocoa, dry powder, unsweetened
+czekolada | 546 4.88 31.3 54.2 0.06 | 0.6 | tabliczka 100, szt 100, kostka 5 | 1 | USDA 170271: Chocolate, dark, 45- 59% cacao solids
+dżem | 278 0.37 0.07 67.8 0.08 | 1.3 | sloik 280 | 1 | USDA 169641: Jams and preserves
+masło orzechowe | 598 22.2 51.4 17.3 1.065 | 1.05 |  | 1 | USDA 174266: Peanut butter, smooth style, with salt (Includes foods for USDA's Food Distribution Program)
+mleko kokosowe | 197 2.02 21.3 2.81 0.0325 | 1 | puszka 400 | 1 | USDA 170173: Nuts, coconut milk, canned (liquid expressed from grated meat and water)
+gnocchi | 160 3.8 0.3 34 1.2 | 0.6 | opakowanie 500 | 1 | typowa etykieta
+pierogi | 190 6 5 30 1 | 1 | szt 30, opakowanie 400 | 1 | typowa etykieta
+kasza kukurydziana | 370 7.11 1.75 75.5 0.0175 | 0.65 |  | 1 | USDA 168867: Cornmeal, degermed, enriched, yellow
+mąka żytnia | 349 10.9 1.52 63.6 0.005 | 0.45 |  | 1 | USDA 168886: Rye flour, medium
+mąka razowa | 340 13.2 2.5 61.3 0.005 | 0.5 |  | 1 | USDA 168893: Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)
+mąka gryczana | 335 12.6 3.1 60.6 0.0275 | 0.5 |  | 1 | USDA 170687: Buckwheat flour, whole-groat
+ciasto filo | 299 7.1 6 50.7 1.208 | 1 | plat 19, opakowanie 250 | 1 | USDA 172791: Phyllo dough
+biszkopty | 363 10.6 9.1 58.7 0.3675 | 0.3 | szt 7, opakowanie 120 | 1 | USDA 172821: Cookies, ladyfingers, without lemon juice and rind
+herbatniki | 435 7 11 75 1 | 0.4 | szt 6, opakowanie 100 | 1 | typowa etykieta
+płatki kukurydziane | 370 7 1 84 1.3 | 0.12 | opakowanie 250 | 1 | typowa etykieta
+galaretka | 380 8 0 85 0.3 | 0.9 | opakowanie 75 | 1 | typowa etykieta
+budyń | 355 0.5 0.1 87 0.1 | 0.7 | opakowanie 40 | 1 | typowa etykieta
+mleko w proszku | 496 26.3 26.7 38.4 0.9275 | 0.5 |  | 1 | USDA 173454: Milk, dry, whole, without added vitamin D
+mleko skondensowane | 321 7.91 8.7 54.4 0.3175 | 1.3 | puszka 530 | 1 | USDA 171275: Milk, canned, condensed, sweetened
+~kawa | 1 0.12 0.02 0 0.005 | 1 |  | 1 | USDA 171890: Beverages, coffee, brewed, prepared with tap water
+tofu | 144 17.3 8.72 0.48 0.035 | 1 | kostka 180, opakowanie 180 | 1 | USDA 172475: Tofu, raw, firm, prepared with calcium sulfate

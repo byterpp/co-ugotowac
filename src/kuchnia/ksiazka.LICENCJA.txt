@@ -1,0 +1,9 @@
+Przepisy w pliku ksiazka.json pochodzą z "Książki kucharskiej" z polskich Wikibooks:
+https://pl.wikibooks.org/wiki/Książka_kucharska
+
+Autorzy: autorzy Wikibooks; lista jest w historii strony każdego przepisu (pole "rev" to numer użytej wersji).
+Licencja: Creative Commons Uznanie autorstwa - Na tych samych warunkach 4.0 (CC BY-SA 4.0)
+https://creativecommons.org/licenses/by-sa/4.0/deed.pl
+
+Zmiany: przepisy podzielono na składniki i kroki, usunięto formatowanie, zdjęcia i dodatkowe opisy.
+Plik ksiazka.json jest udostępniony na tej samej licencji.

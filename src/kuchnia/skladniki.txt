@@ -1,0 +1,297 @@
+# nazwa: jak bywa zapisana, ...     * = dowolna końcówka, polskie litery i wielkość liter nie mają znaczenia
+# nazwa > ogólniejsza               kto ma pierś z kurczaka, ten ma kurczaka
+# ~ nazwa: co ją zastąpi, ...       działa tylko w jedną stronę
+# =forma                           tylko gdy poza nią nic nie ma („mielone”, ale nie „mielone chili”)
+# Gwiazdka na początku linii: przyprawy i podstawy, które na starcie są zaznaczone jako „zawsze mam”.
+
+[przyprawy i podstawy]
+*sól: sol, soli, sola
+*pieprz: pieprz, pieprzu, pieprzem
+*olej lub oliwa: olej, oleju, olejem, olej* rzepakow*, oliwa, oliwy, oliwe, oliwie, oliwa z oliwek, oliwy z oliwek, tluszcz*
+*cukier: cukier, cukru, cukrem, cukier puder, cukru pudru, cukrem pudrem
+*papryka w proszku: papryk* w proszku, papryce w proszku, papryk* slodk* w proszku, slodk* papryk*, ostr* papryk*, papryk* wedzon*, wedzon* papryk*
+*oregano: oregano
+*majeranek: majerank*, majeranek
+*liść laurowy: lisc* laurow*, lisci* laurow*, listk* laurow*, laurow* list*, laurow* lisc*, list* laurow*
+*ziele angielskie: ziel* angielsk*
+*bulion: bulion*, rosol*, kostk* rosolow*, kostk* bulionow*, wywar*, rosol*, drobiow* kost* rosolow*, wolow* kost* rosolow*
+bazylia: bazyli*
+tymianek: tymian*
+curry: curry
+kumin: kumin*, kmin* rzymsk*
+kurkuma: kurkum*
+cynamon: cynamon*
+gałka muszkatołowa: galk* muszkatolow*
+chili: chili*, papryczk*, chilli, papryczk* chili, platk* chili, tabasco, pieprz* cayenne, papryk* chil*
+ocet: ocet, octu, octem, ocet* jablkow*, octu jablkow*, ocet* balsamiczn*, octu balsamiczn*, octem balsamiczn*
+musztarda: musztard*
+ketchup: ketchup*, keczup*
+majonez: majonez*
+sos sojowy: sos* sojow*
+pesto: pesto
+miód: miod*
+sezam: sezam*
+mak: mak, maku, makiem
+rozmaryn: rozmaryn*
+goździki: gozdzik*
+kminek: kminek, kminku, kminkiem
+mięta: mieta, miety, miete, mietowe*
+estragon: estragon*
+szałwia: szalwi*
+kolendra: kolendr*
+lubczyk: lubczyk*
+cząber: czaber, czabru, czabrem
+melisa: melis*
+zioła prowansalskie: ziol* prowansalsk*, prowansalsk*, ziol* wlosk*
+szafran: szafran*
+kardamon: kardamon*
+cukier waniliowy: cukier wanili*, cukru wanili*, cukrem wanili*, wanili*, aromat* wanili*
+żelatyna: zelatyn*, platk* zelatyn*, list* zelatyn*
+chrzan: chrzan*
+kapary: kapar*
+przyprawa warzywna: vegeta, vegety, maggi, przypraw* warzywn*, przypraw* do zup
+sos worcestershire: worcester*
+tahini: tahini, tahin*, past* sezamow*
+smalec: smalec, smalcu, smalcem, slonin*
+wino: wino, wina, winem
+piwo: piwo, piwa, piwem
+mocny alkohol: wodka, wodki, wodke, rum, rumu, rumem, koniak*, brandy, likier*, spirytus*, whisky, amaretto, wermut*
+
+[nabiał i jajka]
+jajka: jajk*, jajek, jaja, jaj, zoltk*, zoltek, bialk*, bialek
+mleko: mleko, mleka, mlekiem, mleku
+masło: maslo, masla, maslem, masle, maselk*, margaryn*
+śmietana: smietany, smietane, smietanie
+śmietanka: smietank*, smietan* kremow*, kremowk*, slodk* smietan*
+jogurt naturalny: jogurt*
+kefir: kefir*, maslank*, mlek* zsiadl*, zsiadl* mlek*, kwasn* mlek*
+ser żółty: ser* zolt*, ser, sera, serem, serze, gouda, goudy, goude, edamsk*, cheddar*, tart* ser*, starteg* sera, oscyp*, ementaler*, gruyer*, ser* topion*, ser* owcz*
+mozzarella: mozzarell*, ser* mozzarell*, mozarell*
+feta: feta, bryndz*, fety, fete, ser* fet*, ser* salatkow*, ser* typu feta
+parmezan: parmezan*, grana padano, ser* parmezan*, ser* gran* padan*, pecorin*, peccorin*, ser* pecorin*
+ser pleśniowy: rokpol*, ser* plesniow*, camembert*, brie, gorgonzol*, ser* brie, ser* camembert, serk* camembert, ser* rokpol*, ser* gorgonzol*
+twaróg: serek wiejsk*, serka wiejsk*, serkiem wiejsk*, twarog*, twarozk*, twarozek, ser* bial*, bial* ser*
+serek śmietankowy: serek, serka, serkiem, serek* smietankow*, serka smietankow*, serkiem smietankow*, philadelphia, mascarpone, ricott*, ser* ricott*, ser* mascarpone
+
+[mięso]
+kurczak: kurczak*, kura, kury, kure, drob, drobiu, drobiow*
+kurczak z kością > kurczak: ud* z kurczaka, ud* kurczak*, udk*, podudzi*, skrzydel*, skrzydelk* z kurczaka, cal* kurczak*, korpus*, porcj* rosolow*
+pierś z kurczaka > kurczak: piers* z kurczaka, piersi* kurczaka, filet* z kurczaka, piers* kurczak*
+indyk: indyk*, piers* z indyka, filet* z indyka
+mięso mielone: mies* mielon*, mielon* mies*, =mielone, mielonk*, wolowin* mielon*, wieprzowin* mielon*, mielon* wolowin*, mielon* wieprzowin*, mielonego mies*, mies* wolowo-wieprzow*, wolow* mies* mielon*, wieprzow* mies* mielon*, drobiow* mies* mielon*
+wieprzowina: wieprzow*, schab*, karkowk*, lopatk*, lopatek, poledwiczk*
+wołowina: wolowin*, wolow*
+cielęcina: cielecin*, ciele*
+jagnięcina: jagniec*, baranin*, barani*
+królik: krolik*
+kaczka: kaczk*, kaczek, kaczor*
+gęś: ges, gesi, gesin*, gesi*
+wątróbka: watrob*
+żeberka > wieprzowina: zeber*
+salami: salami, pepperoni, chorizo
+boczek: boczek, boczk*, bekon*, wedzonk*
+kiełbasa: kielbas*, kabanos*
+szynka: szynk*, wedlin*
+parówki: parowk*, parowek
+
+[ryby]
+tuńczyk: tunczyk*
+łosoś: losos*
+biała ryba: bial* ryb*, karmazyn*, tilapi*, tirapi*, dorsz*, mintaj*, mirun*, morszczuk*, filet* rybn*, ryb*, sandacz*, szczupak*, halibut*, sola, fladr*, okon*, dorad*, filet* z soli, sum, suma, sumem
+krewetki: krewet*
+śledź: sledz*, matias*, matjas*
+pstrąg: pstrag*
+karp: karp*
+makrela: makrel*
+sardynki: sardyn*
+anchois: anchois, sardel*
+owoce morza: owoc* morza, malz*, kalmar*, krab*, osmiorni*
+
+[warzywa]
+cebula: cebul*, szalot*, dymk*, cebulk*
+czosnek: czosn*
+marchew: march*
+pietruszka: pietruszk*, korzen* pietruszki
+natka pietruszki: natk* pietruszki, natk*, zielenin*, lisc* pietruszki, list* pietruszki
+seler: seler*
+por: por, pora, porem, pory, porow
+włoszczyzna: wloszczyzn*, mieszank* warzywn*
+ziemniaki: ziemniak*, kartofl*, pyr*
+pomidory: pomidor*
+pomidory z puszki: pomidor* z puszki, pomidor* krojon*, pomidor* w puszce, krojon* pomidor*, puszk* pomidor*, puszek pomidor*, passat*, przecier* pomidorow*
+koncentrat pomidorowy: koncentrat*, koncentrat* pomidorow*
+suszone pomidory: suszon* pomidor*, pomidor* suszon*
+ogórek: ogor*
+ogórki kiszone: ogor* kiszon*, ogor* kwaszon*, kwaszon* ogor*, kiszon* ogor*, kiszeniak*
+papryka: papryk*, papryce
+cukinia: cukini*, kabacz*
+bakłażan: baklazan*
+brokuł: brokul*
+kalafior: kalafior*
+kapusta: kapust*, kapust* bial*
+kapusta kiszona: kapust* kiszon*, kiszon* kapust*, kapust* kwaszon*, kwaszon* kapust*, kapust* bial* kiszon*, bial* kapust* kiszon*
+kapusta pekińska: kapust* pekinsk*, pekinsk*
+jarmuż: jarmuz*
+szpinak: szpinak*
+sałata: salat* lodow*, salata, salate, salaty, salacie, rukol*, roszponk*, miks* salat
+pieczarki: pieczark*, pieczarek, boczniak*
+burak: burak*, buracz*, botwin*, boczwin*
+dynia: dyni*
+kukurydza: kukurydz*
+groszek: grosz*
+fasola: fasol*, fasol* czerwon*, fasol* bial*
+fasolka szparagowa: fasolk* szparagow*, fasol* szparagow*
+ciecierzyca: ciecierzyc*, cieciork*
+soczewica: soczewic*
+rzodkiewki: rzodkiew*
+szczypiorek: szczypior*
+koperek: koper*, kopru, koprem
+imbir: imbir*
+awokado: awokad*
+oliwki: oliwki, oliwek, oliwkami
+szparagi: szparag*
+kalarepa: kalarep*
+szczaw: szczaw*
+seler naciowy: seler* naciow*, naciow* seler*
+fenkuł: fenkul*, koper* wlosk*, kopru wlosk*
+brukselka: brukselk*, kapust* brukselsk*
+kapusta czerwona: kapust* czerwon*, czerwon* kapust*
+cykoria: cykori*
+rzepa: rzepa, rzepy, rzepe, brukiew, brukwi
+bób: bob, bobu, bobem
+groch: groch, grochu, grochem
+kiełki: kielk*
+grzyby leśne: grzyb*, opien*, gask*, prawdziwk*, borowik*, kurki, kurek, kurkami, podgrzyb*, maslak*, rydz*, smardz*
+grzyby suszone: grzyb* suszon*, suszon* grzyb*, suszon* borowik*, suszon* prawdziwk*, borowik* suszon*
+rzeżucha: rzezuch*
+
+[owoce i orzechy]
+jabłka: jablk*, jablek
+banany: banan*
+cytryna: cytryn*, limonk*, limetk*
+owoce jagodowe: owoc* jagodow*, malin*, borowk*, jagod*, jagody, truskawk*, truskawek, mrozon* owoc*, owoc* mrozon*
+rodzynki: rodzyn*
+pomarańcza: pomarancz*, mandaryn*, klementyn*
+grejpfrut: grejpfrut*, grapefruit*
+śliwki: sliwk*, sliwek
+suszone śliwki: suszon* sliw*, sliw* suszon*
+gruszki: gruszk*, gruszek
+brzoskwinie: brzoskwi*, nektaryn*
+morele: morel*
+suszone morele: suszon* morel*, morel* suszon*
+winogrona: winogron*
+wiśnie: wisni*, czeresni*
+porzeczki: porzecz*
+agrest: agrest*
+żurawina: zurawin*
+ananas: ananas*
+kiwi: kiwi
+mango: mango
+melon: melon*
+arbuz: arbuz*
+granat: granat, granatu, granaty
+figi: figa, figi, fig, figami
+daktyle: daktyl*
+rabarbar: rabarbar*
+wiórki kokosowe: wiork* kokosow*, wiorek kokosow*, kokos, kokosa
+pestki: pestki dyni, pestek dyni, slonecznik*, pestki slonecznika, pestek slonecznika
+orzechy: orzech*, platk* migdal*, migdal*, pistacj*, nerkowc*, orzeszk*, bakali*
+
+[produkty sypkie i pieczywo]
+makaron: makaron*, spaghetti, penne, swiderk*, tagliatelle, fusilli, nitk*, lasagn*, lazani*, rurki, farfalle, cannelloni
+ryż: ryz, ryzu, ryzem
+kasza gryczana: kasz* gryczan*
+kasza jęczmienna: kasz* jeczmienn*, peczak*
+kasza jaglana: kasz* jaglan*
+kasza manna: kasz* mann*, mann*
+kuskus: kuskus*, couscous
+bulgur: bulgur*
+płatki owsiane: platk* owsian*, platki, platkow, platkami
+płatki kukurydziane: platk* kukurydzian*, cornflak*, corn flak*
+mąka ziemniaczana: maka ziemniaczana, maki ziemniaczanej, make ziemniaczana, skrobi*, mak* kartoflan*
+*mąka: maka, maki, make, mace, maka pszenna, maki pszennej, make pszenna
+bułka tarta: bulk* tart*, tart* bulk*, bulce tartej
+chleb: chleb*, kromk*, tost*, pieczyw*, grzank*, bagiet*
+bułki: bulk*, bulek, bulce, bulecz*, kajzer*
+tortilla: tortill*, wrap*
+ciasto francuskie: ciast* francusk*
+drożdże: drozdz*
+proszek do pieczenia: proszk* do pieczenia, proszek do pieczenia
+soda: soda, sody, sode
+kakao: kakao
+czekolada: czekolad*
+dżem: dzem*, konfitur*, powidl*, marmolad*
+masło orzechowe: masl* orzechow*
+mleko kokosowe: mlek* kokosow*, mlecz* kokosow*
+gnocchi: gnocchi, kopytk*
+pierogi: pierog*
+kasza kukurydziana: kasz* kukurydzian*, mak* kukurydzian*, mace kukurydzian*, polent*
+mąka żytnia: mak* zytni*
+mąka razowa: mak* razow*, mak* pelnoziarnist*
+mąka gryczana: mak* gryczan*
+ciasto filo: ciast* filo, ciast* fyllo, ciast* fillo, filo, fyllo
+biszkopty: biszkopt*
+herbatniki: herbatnik*, krakers*
+galaretka: galaretk*
+budyń: budyn*, budyn* smietankow*, budyn* wanili*, budyn* czekoladow*
+mleko w proszku: mlek* w proszku
+mleko skondensowane: mlek* skondensowan*, mlek* zageszczon*
+kawa: kawa, kawy, kawe, espresso
+tofu: tofu
+
+~ grzyby leśne: pieczarki
+~ szałwia: tymianek
+~ smalec: olej lub oliwa
+~ kapusta czerwona: kapusta
+~ kaczka: gęś
+~ gęś: kaczka
+~ pstrąg: łosoś, biała ryba
+~ jagnięcina: wołowina
+~ cielęcina: wołowina
+~ seler naciowy: seler
+~ mąka razowa: mąka
+~ śmietana: jogurt naturalny, śmietanka
+~ śmietanka: śmietana, mleko kokosowe
+~ jogurt naturalny: kefir, śmietana
+~ kefir: jogurt naturalny
+~ ser żółty: mozzarella, parmezan
+~ mozzarella: ser żółty
+~ parmezan: ser żółty
+~ feta: mozzarella, twaróg
+~ serek śmietankowy: twaróg
+~ twaróg: serek śmietankowy
+~ masło: olej lub oliwa
+~ pomidory z puszki: pomidory, koncentrat pomidorowy
+~ koncentrat pomidorowy: pomidory z puszki, ketchup
+~ pierś z kurczaka: indyk
+~ indyk: pierś z kurczaka
+~ boczek: kiełbasa, szynka
+~ kiełbasa: boczek, parówki
+~ szynka: boczek, kiełbasa
+~ parówki: kiełbasa
+~ łosoś: biała ryba
+~ biała ryba: łosoś
+~ cebula: por
+~ por: cebula
+~ włoszczyzna: marchew, pietruszka, seler
+~ natka pietruszki: koperek, szczypiorek
+~ koperek: natka pietruszki, szczypiorek
+~ szczypiorek: natka pietruszki, cebula
+~ brokuł: kalafior
+~ kalafior: brokuł
+~ cukinia: bakłażan
+~ bakłażan: cukinia
+~ kapusta: kapusta pekińska
+~ kapusta pekińska: sałata, kapusta
+~ sałata: kapusta pekińska, szpinak
+~ fasola: ciecierzyca
+~ ciecierzyca: fasola
+~ bulgur: kuskus
+~ szpinak: jarmuż
+~ kasza gryczana: kasza jęczmienna
+~ chleb: bułki
+~ bułki: chleb
+~ cytryna: ocet
+~ miód: cukier
+~ cukier: miód
+~ gnocchi: makaron

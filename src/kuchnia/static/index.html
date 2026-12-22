@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Co ugotować</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23b4460f'/><path d='M7 14h18v4a7 7 0 0 1-7 7h-4a7 7 0 0 1-7-7zM12 10V7M16 10V6M20 10V7' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<style>
+:root { --bg:#f7f5f2; --card:#fff; --ink:#26201b; --soft:#6b6158; --line:#e4ddd5; --accent:#b4460f; --on:#fff; --good:#15703c; --near:#8a5a00; --bad:#b42318; color-scheme:light }
+@media (prefers-color-scheme:dark) { :root { --bg:#161311; --card:#211d1a; --ink:#efe9e3; --soft:#aea296; --line:#3a332d; --accent:#ff9d66; --on:#2b1204; --good:#6fd598; --near:#f0c060; --bad:#ff9c8f; color-scheme:dark } }
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 "Segoe UI",system-ui,sans-serif }
+button,input,textarea,select { font:inherit; color:inherit }
+button,.button { background:var(--card); border:1px solid var(--line); border-radius:9px; padding:7px 13px; cursor:pointer; text-decoration:none; color:inherit; display:inline-block }
+button:hover,.button:hover { border-color:var(--accent) }
+button.main { background:var(--accent); border-color:var(--accent); color:var(--on); font-weight:600 }
+button.small,.button.small { padding:3px 10px; font-size:14px; border-radius:7px }
+button.link { background:none; border:0; padding:0; color:var(--accent); text-align:left }
+button.link:hover { text-decoration:underline }
+button:disabled { opacity:.55; cursor:default }
+:focus-visible { outline:2px solid var(--accent); outline-offset:2px }
+a { color:var(--accent) }
+input,textarea,select { background:var(--card); border:1px solid var(--line); border-radius:9px; padding:8px 11px }
+textarea { width:100%; resize:vertical; display:block }
+main { max-width:900px; margin:auto; padding:22px 20px 70px }
+h1 { font-size:23px; line-height:1.25; margin:0 0 4px } h2 { font-size:17px; margin:0 0 10px }
+.top { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:12px }
+.top b { font-size:18px }
+.card { background:var(--card); border:1px solid var(--line); border-radius:13px; padding:18px 20px; margin:0 0 16px }
+.card textarea,.card input,.card select { background:var(--bg) }
+.soft { color:var(--soft) } .hint { color:var(--soft); font-size:14px; margin:6px 0 0 }
+.row { display:flex; flex-wrap:wrap; gap:9px; align-items:center } .row.gap { margin-top:12px }
+.problem { color:var(--bad); margin:10px 0 0 }
+.item { display:flex; gap:12px; align-items:center; padding:11px 0; border-top:1px solid var(--line) }
+.item:first-of-type { border-top:0 }
+.item > div:first-child { flex:1; min-width:0; overflow-wrap:anywhere }
+.item small { color:var(--soft); font-size:14px; display:block }
+.item button.link { font-weight:600; color:inherit }
+.late { color:var(--bad); font-weight:600 }
+.tag { font-size:13px; border:1px solid var(--line); border-radius:20px; padding:1px 9px; white-space:nowrap; color:var(--soft) }
+.tag.must { border-color:currentColor; color:var(--ink) }
+.score { text-align:right; white-space:nowrap; font-size:14px } .score small { display:block } .score b { font-size:16px }
+.chips { display:flex; flex-wrap:wrap; gap:7px }
+.chips button { font-size:14px; padding:4px 12px; border-radius:20px } .chips button[aria-pressed=true] { background:var(--accent); color:var(--on); border-color:var(--accent) }
+.big { font-size:19px; margin:0 0 4px } .big b { font-size:24px }
+.group { margin-top:18px } .group h3 { font-size:15px; margin:0 0 2px } .group h3::before { content:""; display:inline-block; width:10px; height:10px; border-radius:3px; background:currentColor; margin-right:8px }
+.good h3 { color:var(--good) } .near h3 { color:var(--near) } .missing h3 { color:var(--bad) } .ask h3 { color:var(--soft) }
+.skill { display:flex; flex-wrap:wrap; gap:4px 10px; align-items:baseline; padding:7px 0; border-bottom:1px solid var(--line) }
+.skill > div { flex:1 1 300px; min-width:0; overflow-wrap:anywhere } .skill small { display:block; color:var(--soft); font-size:14px }
+.skill:last-child { border-bottom:0 }
+ul.plain { margin:4px 0 0; padding-left:20px } ul.plain li { margin:3px 0 }
+details summary { cursor:pointer; color:var(--soft) } details[open] summary { margin-bottom:8px }
+pre { white-space:pre-wrap; overflow-wrap:anywhere; font:14px/1.5 "Segoe UI",system-ui,sans-serif; background:var(--bg); padding:12px; border-radius:9px; max-height:420px; overflow:auto; margin:0 }
+.fields { display:grid; grid-template-columns:1fr 1fr; gap:12px } .fields label { font-size:14px; color:var(--soft) } .fields input,.fields textarea { width:100%; margin-top:3px; color:var(--ink) } .wide { grid-column:1/-1 }
+#toast { position:fixed; bottom:22px; left:50%; translate:-50% 0; background:var(--ink); color:var(--bg); border-radius:10px; padding:10px 18px; max-width:90vw }
+@media (max-width:620px) { .fields { grid-template-columns:1fr } .item { flex-wrap:wrap } .item > div:first-child { flex-basis:100% } .score { text-align:left } main { padding:14px 12px 60px } }
+.thing { display:inline-flex; align-items:center; border:1px solid var(--line); border-radius:20px; overflow:hidden; font-size:14px; background:var(--bg) }
+.thing button { border:0; border-radius:0; padding:4px 10px; background:none; font-size:14px } .thing button + button { padding:4px 10px 4px 4px; color:var(--soft) }
+.thing.soon { border-color:var(--near); color:var(--near); font-weight:600 }
+.section { margin:12px 0 4px; font-size:14px; color:var(--soft) }
+.filters { margin-top:4px } .filters input[type=search] { flex:1; min-width:160px } .filters label { display:flex; gap:6px; align-items:center }
+ol { padding-left:22px } ol li { margin:9px 0 }
+.need { display:flex; gap:10px; padding:7px 0; border-bottom:1px solid var(--line); align-items:baseline } .need:last-child { border:0 } .need i { font-style:normal; width:18px; flex:none; text-align:center } .need > div { flex:1; min-width:0; overflow-wrap:anywhere }
+.ok i { color:var(--good) } .swap i { color:var(--near) } .no i { color:var(--bad) }
+.facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(92px,1fr)); gap:10px } .facts div { background:var(--bg); border:1px solid var(--line); border-radius:10px; padding:10px } .facts b { display:block; font-size:19px }
+.scroll { overflow-x:auto } table { border-collapse:collapse; width:100%; font-size:14px; margin-top:8px } th, td { text-align:right; padding:6px 8px; border-bottom:1px solid var(--line); white-space:nowrap } th:first-child { text-align:left } tbody th { font-weight:400 } tbody tr:last-child > * { font-weight:600; border-bottom:0 }
+.steps { font-size:17px } .fields .checks { display:flex; flex-wrap:wrap; gap:14px } .fields .checks label { display:flex; gap:6px; align-items:center } .fields .checks input { width:auto; margin:0 }
+</style>
+</head>
+<body>
+<main id="main"></main>
+<div id="toast" role="status" hidden></div>
+<script>
+"use strict";
+let S = null, draft = null, unknown = [], portions = 0;
+const F = { meal: "", time: 0, meatless: false, words: "", kcal: 0, sort: "", source: "", buy: 2, plan: [] };
+const PAGE = 25;
+const main = document.getElementById("main"), toast = document.getElementById("toast");
+
+// Everything is put on the page as text, never as HTML.
+function h(tag, props, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(props || {})) {
+    if (v === undefined || v === null || v === false) continue;
+    if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+    else if (k === "class") e.className = v;
+    else if (k === "value") e.value = v;
+    else e.setAttribute(k, v === true ? "" : v);
+  }
+  e.append(...kids.flat(3).filter(x => x !== null && x !== undefined && x !== false && x !== ""));
+  return e;
+}
+async function api(path, body) {
+  let r;
+  try { r = await fetch("/api/" + path, body === undefined ? {} : { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }); }
+  catch { throw new Error("program jest wyłączony. Uruchom go jeszcze raz"); }
+  const data = await r.json();
+  if (!r.ok) throw new Error(data.error);
+  return data;
+}
+let timer;
+function say(text) { toast.textContent = text; toast.hidden = false; clearTimeout(timer); timer = setTimeout(() => toast.hidden = true, 4500); }
+function act(work) {
+  return async e => {
+    const b = e?.currentTarget instanceof HTMLButtonElement ? e.currentTarget : null;
+    if (b) b.disabled = true;
+    try { await work(e); } catch (x) { say(cap(x.message)); } finally { if (b) b.disabled = false; }
+  };
+}
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+const button = (text, work, cls) => h("button", { type: "button", class: cls, onclick: act(work) }, text);
+const go = to => { if (location.hash === to || (!location.hash && to === "#/")) draw(); else location.hash = to; };
+const plural = (n, one, few, many) => `${n} ${n === 1 ? one : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? few : many}`;
+const time = m => m < 60 ? m + " min" : `${Math.floor(m / 60)} h${m % 60 ? " " + m % 60 + " min" : ""}`;
+const line = (...x) => x.filter(Boolean).join(" · ");
+const fold = s => s.toLowerCase().replaceAll("ł", "l").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+
+// ---------- home ----------
+function home() {
+  const list = h("div", {});
+  const show = () => list.replaceChildren(...lists(show).flat().filter(Boolean));
+  const chip = (id, name) => h("button", { type: "button", "data-meal": id, "aria-pressed": String(F.meal === id), onclick: e => { F.meal = id; e.target.parentNode.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.meal === id))); show(); } }, name);
+  const times = h("select", { "aria-label": "Czas", onchange: e => { F.time = +e.target.value; show(); } }, [[0, "Czas dowolny"], [15, "Do 15 minut"], [30, "Do 30 minut"], [45, "Do 45 minut"], [60, "Do godziny"]].map(([v, n]) => h("option", { value: v }, n)));
+  times.value = F.time;
+  const pick = (key, label, options) => { const s = h("select", { "aria-label": label, onchange: e => { F[key] = e.target.value; show(); } }, options.map(([v, n]) => h("option", { value: v }, n))); s.value = F[key]; return s; };
+  const veg = h("input", { type: "checkbox", onchange: e => { F.meatless = e.target.checked; show(); } }); veg.checked = F.meatless;
+  show();
+  return [
+    h("div", { class: "top" }, h("b", {}, "Co ugotować"), h("div", { class: "row" }, button("Dodaj własny przepis", () => { draft = null; go("#/nowy"); }, "small"), button("Zamknij program", async () => {
+      await api("quit", {}); main.replaceChildren(h("div", { class: "card" }, h("h1", {}, "Program zamknięty"), h("p", { class: "soft" }, "Możesz zamknąć tę kartę."))); }, "small"))),
+    kitchen(),
+    h("section", { class: "card" }, h("h2", {}, S.pantry.length ? "Pomysły" : "Wszystkie przepisy"),
+      h("div", { class: "chips" }, chip("", "Wszystko"), S.meals.map(m => chip(m, cap(m)))),
+      h("div", { class: "row gap filters" }, times, h("label", { title: "Dodatki mięsne pomiń, a bulion weź warzywny" }, veg, "Bez mięsa"), h("input", { type: "search", placeholder: "Szukaj dania", "aria-label": "Szukaj dania", value: F.words, oninput: e => { F.words = e.target.value; show(); } })),
+      h("div", { class: "row gap filters" }, pick("kcal", "Kalorie", [[0, "Kalorie dowolne"], [300, "Do 300 kcal"], [500, "Do 500 kcal"], [700, "Do 700 kcal"], [900, "Do 900 kcal"]]),
+        pick("source", "Skąd przepis", [["", "Wszystkie źródła"], ["own", "Tylko moje"], ["base", "Tylko podstawowe"], ["book", "Tylko książka kucharska"]]),
+        pick("sort", "Kolejność", [["", "Najlepiej pasujące"], ["kcal", "Najmniej kalorii"], ["protein", "Najwięcej białka"], ["salt", "Najmniej soli"]])), list),
+  ];
+}
+function kitchen() {
+  const field = h("textarea", { rows: 2, id: "have", placeholder: "Np. jajka, ryż, pierś z kurczaka, cebula, resztka sera", "aria-label": "Co masz w kuchni", onkeydown: e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); add.click(); } } });
+  const put = async text => {
+    const r = await api("pantry/add", { text });
+    unknown = r.unknown; if (r.found.length) say("Dodane: " + r.found.join(", ")); await draw(false); document.getElementById("have")?.focus();
+  };
+  const add = button("Dodaj", () => put(field.value), "main");
+  const mine = new Set(S.pantry.map(p => p[0]));
+  return h("section", { class: "card" }, h("h2", {}, "Co masz w kuchni"), field, h("div", { class: "row gap" }, add, S.pantry.length ? button("Wyczyść listę", async () => { if (confirm("Usunąć z listy wszystko, co masz?")) { await api("pantry/clear", {}); await draw(false); } }) : null),
+    unknown.map(u => h("p", { class: "problem" }, `Nie znam: ${u.word}. `, u.maybe ? h("button", { type: "button", class: "link", onclick: act(() => put(u.maybe)) }, `Chodzi o „${u.maybe}”?`) : "")),
+    S.pantry.length ? [h("div", { class: "chips", style: "margin-top:14px" }, S.pantry.map(([n, soon]) => h("span", { class: "thing" + (soon ? " soon" : "") },
+      h("button", { type: "button", "aria-pressed": String(soon), title: soon ? "Zaznaczone: zużyj najpierw" : "Kliknij, jeśli trzeba to szybko zużyć", onclick: act(async () => { await api("pantry/soon", { name: n, on: !soon }); await draw(false); }) }, (soon ? "⏳ " : "") + n),
+      h("button", { type: "button", "aria-label": "Usuń: " + n, onclick: act(async () => { await api("pantry/remove", { name: n }); await draw(false); }) }, "×")))),
+      h("p", { class: "hint" }, "Kliknij rzecz, która zaraz się zepsuje. Dania, które ją zużyją, będą wyżej.")] : null,
+    h("details", { style: "margin-top:12px" }, h("summary", {}, `Zawsze mam: ${S.basics.join(", ") || "nic"}`), h("p", { class: "hint", style: "margin-bottom:8px" }, "Tych rzeczy nie trzeba wpisywać. Kliknij, żeby zmienić."),
+      h("div", { class: "chips" }, [...new Set([...S.sections["przyprawy i podstawy"], "mąka", ...S.basics])].map(n => toggle(n, S.basics.includes(n), on => api("basics", { name: n, on }))))),
+    h("details", { style: "margin-top:8px" }, h("summary", {}, "Wybierz z listy zamiast pisać"), Object.entries(S.sections).filter(([s]) => s !== "przyprawy i podstawy").map(([s, names]) => [h("div", { class: "section" }, cap(s)), h("div", { class: "chips" }, names.filter(n => !S.basics.includes(n)).map(n => toggle(n, mine.has(n), on => on ? api("pantry/add", { text: n }) : api("pantry/remove", { name: n }))))])));
+}
+const toggle = (name, on, work) => h("button", { type: "button", "aria-pressed": String(on), onclick: act(async () => { await work(!on); await draw(false); }) }, name);
+function lists(show) {
+  const words = fold(F.words).split(/\s+/).filter(Boolean);
+  const all = S.recipes.filter(r => (!F.meal || r.meals.includes(F.meal)) && (!F.time || r.minutes && r.minutes <= F.time) && (!+F.kcal || r.n.known && r.n.kcal <= F.kcal) && (!F.source || (r.source || "base") === F.source) && (!F.meatless || r.meatless) && words.every(w => fold(r.title).includes(w)));
+  if (F.sort) all.sort((a, b) => b.n.known - a.n.known || (F.sort === "protein" ? b.n.protein - a.n.protein : a.n[F.sort] - b.n[F.sort]));
+  const block = (title, items) => items.length ? h("div", { class: "group" }, h("b", {}, `${title} (${items.length})`), rows(items, 6)) : null;
+  const more = (title, items) => items.length ? h("details", { class: "group" }, h("summary", {}, `${title} (${items.length})`), rows(items)) : null;
+  const hidden = S.hidden.length ? h("details", { class: "group" }, h("summary", {}, `Ukryte (${S.hidden.length})`), S.hidden.map(([k, t]) => h("div", { class: "item" }, h("div", {}, t), button("Przywróć", async () => { await api("recipes/hide", { key: k, on: false }); await draw(false); }, "small")))) : null;
+  if (!all.length) return [h("p", { class: "soft" }, "Żaden przepis nie pasuje do tych ustawień."), hidden];
+  if (words.length || !S.pantry.length) return [h("div", { style: "margin-top:8px" }, rows(all)), hidden];
+  const sure = n => all.filter(r => r.missing.length === n && !r.unknown), now = sure(0);
+  const shopping = h("div", { class: "chips", role: "group", "aria-label": "Ile mogę dokupić" }, h("span", { class: "soft" }, "Mogę dokupić:"), [[0, "nic"], [1, "1 rzecz"], [2, "do 2 rzeczy"], [3, "do 3 rzeczy"]].map(([n, name]) =>
+    h("button", { type: "button", "data-buy": n, "aria-pressed": String(F.buy === n), onclick: () => { F.buy = n; F.plan = []; show(); document.querySelector(`[data-buy="${n}"]`)?.focus(); } }, name)));
+  F.plan = F.plan.filter(n => !S.pantry.some(([p]) => p === n));  // bought in the meantime
+  if (F.plan.length) {
+    const got = enabled(all, F.plan);
+    return [shopping, block(`Zrobisz, gdy dokupisz: ${F.plan.join(" i ")}`, got) || h("p", { class: "soft" }, "Przy tych ustawieniach te zakupy nic nie dadzą."), h("div", { style: "margin-top:12px" }, button("← Wszystkie propozycje", () => { F.plan = []; show(); }, "small"))];
+  }
+  const ideas = F.buy ? purchases(all, F.buy) : [], left = all.filter(r => r.unknown && r.missing.length <= F.buy), far = all.filter(r => r.missing.length > F.buy);
+  return [shopping, now.length ? block("Zrobisz od razu", now) : h("p", { class: "soft" }, F.buy ? "Z samych tych rzeczy nic nie wyjdzie, ale niewiele brakuje." : "Z samych tych rzeczy nic nie wyjdzie. Zaznacz wyżej, że możesz coś dokupić."),
+    ideas.length ? h("div", { class: "group" }, h("b", {}, "Najbardziej opłaca się dokupić"), h("p", { class: "hint" }, "Kliknij, żeby zobaczyć, co wtedy zrobisz."), h("div", { class: "chips" }, ideas.map(([names, n]) =>
+      h("button", { type: "button", onclick: () => { F.plan = names; show(); } }, `${names.join(" + ")}: ${plural(n, "nowe danie", "nowe dania", "nowych dań")}`)))) : null,
+    [1, 2, 3].filter(n => n <= F.buy).map(n => block(n === 1 ? "Dokup jedną rzecz" : n === 2 ? "Dokup dwie rzeczy" : "Dokup trzy rzeczy", sure(n))),
+    more("Do sprawdzenia, bo nie znam wszystkich składników", left), more("Brakuje więcej", far), hidden];
+}
+// dishes that can't be made now, but can with these things
+const enabled = (all, names) => all.filter(r => r.missing.length && !r.unknown && r.buy.every(ways => ways.some(x => names.includes(x))));
+function purchases(all, most) {
+  const near = all.filter(r => r.missing.length && r.missing.length <= Math.min(most, 2) && !r.unknown);
+  const direct = names => names.reduce((n, x) => n + near.filter(r => r.missing.some(m => m.split(" lub ").includes(x))).length, 0);
+  const best = (sets, seen) => sets.map(names => [names, enabled(near, names)]).filter(x => x[1].length > 1)
+    .sort((a, b) => b[1].length - a[1].length || direct(b[0]) - direct(a[0]) || a[0].join().localeCompare(b[0].join(), "pl"))
+    .filter(x => { const same = x[1].map(r => r.key).join(); return !seen.has(same) && seen.add(same); }).map(([names, found]) => [names, found.length]);
+  const seen = new Set(), one = best([...new Set(near.flatMap(r => r.buy.flat()))].map(x => [x]), seen), top = one.slice(0, 5);
+  if (most < 2) return top;
+  const pairs = new Map(), add = (a, b) => { if (a !== b) { const p = [a, b].sort((x, y) => x.localeCompare(y, "pl")); pairs.set(p.join("|"), p); } };
+  near.filter(r => r.buy.length === 2).forEach(r => r.buy[0].forEach(a => r.buy[1].forEach(b => add(a, b))));
+  one.slice(0, 12).forEach(([[a]]) => one.slice(0, 12).forEach(([[b]]) => add(a, b)));
+  const used = {};  // the same thing in every pair would be one idea repeated
+  const two = best([...pairs.values()], seen).filter(([names]) => names.every(x => (used[x] || 0) < 2) && names.forEach(x => used[x] = (used[x] || 0) + 1) === undefined);
+  return [...top, ...two.slice(0, 5)];
+}
+function rows(items, first = PAGE) {  // hundreds of dishes: a page at a time
+  const box = h("div", {}), next = h("button", { type: "button", class: "small", style: "margin-top:10px" });
+  let shown = 0;
+  const add = () => { const end = shown + (shown ? PAGE : first); items.slice(shown, end).forEach(r => next.before(row(r))); shown = end; next.hidden = shown >= items.length; next.textContent = `Pokaż kolejne (zostało ${items.length - shown})`; };
+  next.onclick = add; box.append(next); add();
+  return box;
+}
+const num = x => String(x).replace(".", ",");
+const brief = n => n.known ? `${n.rough ? "co najmniej" : "ok."} ${Math.round(n.kcal / 10) * 10} kcal, białko ${Math.round(n.protein)} g, sól ${num(n.salt)} g` : "";
+function row(r) {
+  const swap = [...r.instead, ...r.check].map(([a, b]) => `zamiast „${a}”: ${b}`).join(", ");
+  return h("div", { class: "item" }, h("div", {}, h("button", { type: "button", class: "link", onclick: () => { portions = 0; go("#/przepis/" + r.key); } }, r.title),
+    h("small", {}, line(r.minutes ? time(r.minutes) : "", r.source === "own" ? "Twój przepis" : r.source === "book" ? "Książka kucharska" : "", r.ago === null ? "" : r.ago === 0 ? "było dzisiaj" : r.ago < 14 ? `było ${plural(r.ago, "dzień", "dni", "dni")} temu` : "")),
+    r.n.known ? h("small", {}, brief(r.n)) : null,
+    S.pantry.length && r.missing.length ? h("small", {}, "Do kupienia: ", h("b", {}, r.missing.join(", "))) : null, swap ? h("small", {}, cap(swap)) : null, r.unknown ? h("small", {}, `Do sprawdzenia: ${plural(r.unknown, "składnik, którego", "składniki, których", "składników, których")} nie znam`) : null,
+    r.soon.length ? h("small", { style: "color:var(--near)" }, "⏳ Zużyje: " + r.soon.join(", ")) : null));
+}
+
+// ---------- one recipe ----------
+const back = () => h("div", { class: "top" }, button("← Wszystkie dania", () => go("#/"), "small"));
+async function recipe(key) {
+  const r = await api(`recipes/${key}` + (portions ? "/" + portions : "")), n = r.cook_for;
+  const mark = { have: ["ok", "✓", "masz"], check: ["swap", "?", ""], instead: ["swap", "↔", ""], missing: ["no", "✗", "brakuje"], unknown: ["", "?", "nie znam, sprawdź"] };
+  const need = x => { const [cls, sign, word] = x.optional && x.state === "missing" ? ["", "–", ""] : mark[x.state];
+    const note = x.state === "instead" ? `możesz użyć: ${x.thing}` : x.state === "check" ? `masz „${x.thing}”, sprawdź, czy się nada` : word === "masz" ? "" : word;
+    return h("div", { class: "need " + cls }, h("i", { title: word || note || "można pominąć" }, sign), h("div", {}, x.name, x.amount ? h("span", { class: "soft" }, " – " + x.amount) : null, x.optional ? h("span", { class: "soft" }, " (można pominąć)") : null, note ? h("small", { style: "display:block" }, note) : null)); };
+  const plain = () => [r.title, "", ...r.needs.map(x => "- " + x.name + (x.amount ? ": " + x.amount : "")), "", ...r.steps.map((s, i) => `${i + 1}. ${s}`)].join("\n");
+  const change = d => async () => { portions = Math.max(1, Math.min(50, n + d)); await draw(false); };
+  const ended = r.used.map(name => { const c = h("input", { type: "checkbox", value: name }); return [c, h("label", {}, c, name)]; });
+  const done = h("section", { class: "card", hidden: true }, h("h2", {}, "Smacznego! Co się skończyło?"), h("p", { class: "soft", style: "margin:0 0 10px" }, "Zaznaczone rzeczy znikną z listy."), h("div", { class: "row" }, ended.map(e => e[1])),
+    h("div", { class: "row gap" }, button("Gotowe", async () => { await api("recipes/cooked", { key, gone: ended.filter(e => e[0].checked).map(e => e[0].value) }); say("Zapisane."); go("#/"); }, "main")));
+  return [back(), h("section", { class: "card" }, h("h1", {}, r.title), h("p", { class: "soft", style: "margin:0" }, line(r.minutes ? time(r.minutes) : "", r.meals.join(", "))),
+      /^https?:/.test(r.url) ? h("p", { style: "margin:4px 0 0" }, h("a", { href: r.url, target: "_blank", rel: "noopener noreferrer" }, r.source === "book" ? "Książka kucharska, Wikibooks" : "Strona z przepisem"),
+        r.source === "book" ? [" · autorzy na stronie przepisu · ", h("a", { href: "https://creativecommons.org/licenses/by-sa/4.0/deed.pl", target: "_blank", rel: "noopener noreferrer" }, "CC BY-SA 4.0")] : null) : null,
+      h("div", { class: "row gap" }, r.source ? "Dzielę na porcje:" : "Porcje:", h("button", { type: "button", class: "small", "aria-label": "Mniej porcji", onclick: act(change(-1)) }, "−"), h("b", {}, n), h("button", { type: "button", class: "small", "aria-label": "Więcej porcji", onclick: act(change(1)) }, "+")),
+      r.source ? h("p", { class: "hint" }, r.portions ? `Ilości są na ${plural(r.portions, "porcję", "porcje", "porcji")}. Zmiana przelicza tylko kalorie na porcję.` : "Autor nie podał liczby porcji, więc program ją zgaduje. Popraw, jeśli dzielisz inaczej.") : null),
+    h("section", { class: "card" }, h("h2", {}, "Składniki"), r.needs.map(need), !r.source && n !== r.portions ? h("p", { class: "hint" }, "Przeliczyłem tylko składniki. Ilości i czasy podane w krokach są na " + plural(r.portions, "porcję", "porcje", "porcji") + ".") : null),
+    facts(r),
+    r.steps.length ? h("section", { class: "card steps" }, h("h2", {}, "Przygotowanie"), h("ol", {}, r.steps.map(s => h("li", {}, s)))) : null,
+    done, h("div", { class: "row" }, button("Ugotowane", async () => { done.hidden = false; done.scrollIntoView({ block: "center" }); }, "main"), button("Kopiuj przepis", async () => { await navigator.clipboard.writeText(plain()); say("Skopiowane. Możesz wkleić np. do wiadomości do siebie."); }),
+      r.source === "own" ? button("Usuń przepis", async () => { if (confirm(`Usunąć „${r.title}”? Tego nie da się cofnąć.`)) { await api("recipes/remove", { key }); go("#/"); } }) : button("Nie pokazuj więcej", async () => { await api("recipes/hide", { key, on: true }); say("Ukryte. Znajdziesz je na dole listy."); go("#/"); }))];
+}
+
+const tableRow = (name, grams, p) => h("tr", {}, h("th", { scope: "row" }, name), h("td", {}, grams), h("td", {}, String(Math.round(p.kcal))), [p.protein, p.fat, p.carbs, p.salt].map(x => h("td", {}, num(x) + " g")));
+function facts(r) {
+  const n = r.nutrition, change = d => act(async () => { await api("salt", { grams: r.salt_each + d }); await draw(false); });
+  if (!n.kcal) return null;
+  const cell = (name, value, unit) => h("div", {}, h("b", {}, num(value) + " " + unit), h("small", {}, name));
+  return h("section", { class: "card" }, h("h2", {}, "Wartości odżywcze jednej porcji"),
+    h("div", { class: "facts" }, cell("kalorie", Math.round(n.kcal), "kcal"), cell("białko", Math.round(n.protein), "g"), cell("tłuszcz", Math.round(n.fat), "g"), cell("węglowodany", Math.round(n.carbs), "g"), cell("sól", n.salt, "g")),
+    n.left_out.length ? h("p", { class: "problem" }, `Bez: ${n.left_out.join(", ")}. Dla tych składników nie umiem ustalić ilości, więc prawdziwe liczby są wyższe.`) : null,
+    n.to_taste ? h("div", { class: "row gap" }, "Dosalasz na porcję:", h("button", { type: "button", class: "small", "aria-label": "Mniej soli", disabled: r.salt_each <= 0, onclick: change(-0.5) }, "−"), h("b", {}, num(r.salt_each) + " g"), h("button", { type: "button", class: "small", "aria-label": "Więcej soli", disabled: r.salt_each >= 5, onclick: change(0.5) }, "+")) : null,
+    h("details", {}, h("summary", {}, `Rozpiska na składniki (całe danie, ${plural(n.portions, "porcja", "porcje", "porcji")})`), h("div", { class: "scroll" }, h("table", {},
+      h("thead", {}, h("tr", {}, ["Składnik", "Ilość", "kcal", "Białko", "Tłuszcz", "Węgl.", "Sól"].map(x => h("th", { scope: "col" }, x)))),
+      h("tbody", {}, [...n.parts, { name: "dodana sól", grams: Math.round(n.added_salt * n.portions), kcal: 0, protein: 0, fat: 0, carbs: 0, salt: Math.round(n.added_salt * n.portions * 10) / 10 }].filter(p => p.name !== "dodana sól" || p.salt).map(p => tableRow(p.name, p.grams + " g", p)), tableRow("Razem", "", n.whole))))),
+    h("p", { class: "hint" }, (n.to_taste ? "Przepis mówi tylko „sól”, więc jej ilość to Twoje ustawienie (1 g to mniej więcej szósta część łyżeczki). " : "") + "To szacunek z typowych wartości produktów. WHO zaleca mniej niż 5 g soli dziennie."));
+}
+
+// ---------- own recipe ----------
+function form() {
+  const d = draft || {}, link = h("input", { type: "url", placeholder: "https://…", "aria-label": "Link do przepisu", style: "flex:1; min-width:200px" });
+  const f = { title: h("input", { value: d.title, maxlength: 200 }), minutes: h("input", { type: "number", min: 1, max: 1440, value: draft ? d.minutes || "" : 30 }), portions: h("input", { type: "number", min: 1, max: 50, value: draft ? d.portions || "" : 2 }), ingredients: h("textarea", { rows: 9, placeholder: "Każdy składnik w osobnej linii, np.\n2 jajka\n200 g mąki" }), steps: h("textarea", { rows: 9, placeholder: "Każdy krok w osobnej linii" }) };
+  f.ingredients.value = d.ingredients || ""; f.steps.value = d.steps || "";
+  const meals = S.meals.map(m => { const c = h("input", { type: "checkbox", value: m }); return [c, h("label", {}, c, m)]; });
+  return [back(), h("section", { class: "card" }, h("h1", {}, "Nowy przepis"), h("p", { class: "soft" }, "Wklej link, a program spróbuje odczytać przepis ze strony. Możesz też wpisać go poniżej."), h("div", { class: "row" }, link, button("Odczytaj", async () => { draft = await api("recipes/read", { url: link.value }); await draw(); say("Odczytane. Sprawdź" + (draft.minutes && draft.portions ? "" : ", uzupełnij czas i porcje") + " i zapisz."); }))),
+    h("section", { class: "card" }, h("div", { class: "fields" }, h("label", { class: "wide" }, "Nazwa", f.title), h("label", {}, "Czas w minutach", f.minutes), h("label", {}, "Porcje", f.portions), h("div", { class: "wide checks" }, meals.map(m => m[1])), h("label", { class: "wide" }, "Składniki", f.ingredients), h("label", { class: "wide" }, "Przygotowanie", f.steps)),
+      h("div", { class: "row gap" }, button("Zapisz przepis", async () => { const r = await api("recipes/add", { url: d.url || "", ...Object.fromEntries(Object.entries(f).map(([k, i]) => [k, i.value])), meals: meals.filter(m => m[0].checked).map(m => m[0].value) }); draft = null; portions = 0; location.replace("#/przepis/" + r.key); }, "main")))];
+}
+let turn = 0;
+async function draw(top = true) {
+  const mine = ++turn, y = scrollY;
+  try {
+    S = await api("state");
+    const m = location.hash.match(/^#\/przepis\/([a-z0-9-]+)$/), opened = [...main.querySelectorAll("details")].map(d => d.open);
+    const view = m ? await recipe(m[1]) : location.hash === "#/nowy" ? form() : home();
+    if (mine !== turn) return;
+    main.replaceChildren(...view.flat(3).filter(Boolean));
+    if (!top) [...main.querySelectorAll("details")].forEach((d, i) => d.open = !!opened[i]);
+    scrollTo(0, top ? 0 : y);
+  } catch (e) { main.replaceChildren(h("div", { class: "card" }, h("p", { class: "problem" }, cap(e.message)), button("Wróć na początek", () => go("#/")))); }
+}
+addEventListener("hashchange", () => { unknown = []; draw(); });
+draw();
+</script>
+</body>
+</html>

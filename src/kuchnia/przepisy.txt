@@ -1,0 +1,673 @@
+# = Nazwa | pory | minuty | porcje
+# składnik: ilość; składnik/zamiennik: ilość; składnik: ilość ?     (? = można pominąć, ! = bez zamienników)
+# - krok
+
+= Jajecznica na maśle | śniadanie, kolacja | 10 | 1
+jajka: 3 szt.; masło: 1 łyżka; szczypiorek: 1 łyżka ?; sól; pieprz
+- Rozpuść masło na małym ogniu.
+- Wbij jajka, posól i mieszaj powoli, aż się zetną, ale zostaną wilgotne.
+- Dopraw pieprzem i posyp szczypiorkiem.
+
+= Jajecznica z cebulą i kiełbasą | śniadanie, kolacja | 15 | 2
+jajka: 5 szt.; kiełbasa: 100 g; cebula: 1 szt.; olej lub oliwa: 1 łyżka; sól; pieprz
+- Pokrój kiełbasę i cebulę w kostkę, podsmaż na oleju, aż cebula się zeszkli.
+- Wbij jajka i mieszaj na małym ogniu, aż się zetną.
+- Dopraw solą i pieprzem.
+
+= Omlet z serem | śniadanie, kolacja | 10 | 1
+jajka: 3 szt.; ser żółty: 40 g; masło: 1 łyżka; mleko: 2 łyżki ?; szynka: 2 plastry ?; sól; pieprz
+- Roztrzep jajka z mlekiem, solą i pieprzem.
+- Wylej na rozgrzane masło i smaż na średnim ogniu, podważając brzegi.
+- Gdy wierzch prawie się zetnie, posyp serem i pokrojoną szynką, złóż na pół i smaż jeszcze minutę.
+
+= Szakszuka | śniadanie, kolacja, obiad | 25 | 2
+jajka: 4 szt.; pomidory z puszki: 400 g; cebula: 1 szt.; czosnek: 2 ząbki ?; papryka: 1 szt. ?; kumin: 1/2 łyżeczki ?; papryka w proszku: 1 łyżeczka; olej lub oliwa: 2 łyżki; sól; chleb: 4 kromki ?
+- Podsmaż na oleju pokrojoną cebulę i paprykę, po 5 minutach dodaj posiekany czosnek, kumin i paprykę w proszku.
+- Wlej pomidory z puszki, posól i gotuj 10 minut, aż sos zgęstnieje.
+- Zrób w sosie dołki, wbij w nie jajka, przykryj i trzymaj na małym ogniu 5–8 minut, aż białka się zetną.
+- Podawaj z chlebem.
+
+= Jajka sadzone z ziemniakami i kefirem | obiad | 35 | 2
+jajka: 4 szt.; ziemniaki: 600 g; kefir: 400 ml; masło: 1 łyżka; koperek: 1 łyżka ?; sól
+- Ugotuj obrane ziemniaki w osolonej wodzie, około 20 minut od zagotowania.
+- Usmaż jajka na maśle na średnim ogniu, aż białko się zetnie.
+- Ziemniaki posyp koperkiem, podawaj z jajkami i szklanką zimnego kefiru.
+
+= Pasta jajeczna | śniadanie, kolacja | 20 | 3
+jajka: 5 szt.; majonez: 2 łyżki; musztarda: 1 łyżeczka ?; szczypiorek: 2 łyżki ?; sól; pieprz; chleb: 6 kromek
+- Gotuj jajka 9 minut od zagotowania wody, ostudź w zimnej wodzie i obierz.
+- Rozgnieć widelcem z majonezem i musztardą, dodaj szczypiorek, sól i pieprz.
+- Podawaj na chlebie.
+
+= Tosty francuskie | śniadanie, deser | 15 | 2
+chleb: 4 kromki; jajka: 2 szt.; mleko: 100 ml; masło: 1 łyżka; cukier: 1 łyżeczka ?; cynamon: szczypta ?; dżem/miód: 2 łyżki ?
+- Roztrzep jajka z mlekiem, cukrem i cynamonem.
+- Zanurz kromki chleba na chwilę z obu stron.
+- Smaż na maśle po 2–3 minuty z każdej strony na złoto. Podawaj z dżemem lub miodem.
+
+= Owsianka z bananem | śniadanie | 10 | 1
+płatki owsiane: 50 g; mleko: 250 ml; banany: 1 szt.; miód: 1 łyżeczka ?; orzechy: 1 łyżka ?; cynamon: szczypta ?; sól
+- Gotuj płatki z mlekiem i szczyptą soli na małym ogniu 5 minut, mieszając.
+- Dodaj pokrojonego banana, miód, orzechy i cynamon.
+
+= Owsianka z jabłkiem i cynamonem | śniadanie | 15 | 1
+płatki owsiane: 50 g; mleko: 250 ml; jabłka: 1 szt.; cynamon: 1/2 łyżeczki; miód: 1 łyżeczka ?; rodzynki: 1 łyżka ?
+- Zetrzyj jabłko na tarce i podgrzej w garnku z cynamonem 2 minuty.
+- Dodaj płatki, mleko i rodzynki, gotuj 5–7 minut, mieszając. Dosłodź miodem.
+
+= Nocna owsianka z jogurtem | śniadanie | 5 | 1
+płatki owsiane: 50 g; jogurt naturalny: 150 g; mleko: 80 ml; owoce jagodowe/banany: garść; miód: 1 łyżeczka ?
+- Wymieszaj w słoiku płatki, jogurt, mleko i miód.
+- Dodaj owoce jagodowe lub banana i wstaw do lodówki na co najmniej 4 godziny, najlepiej na noc.
+
+= Naleśniki | obiad, deser, śniadanie | 30 | 3
+mąka: 250 g; mleko: 400 ml; jajka: 2 szt.; olej lub oliwa: 3 łyżki; sól; dżem/twaróg/masło orzechowe: do nadzienia ?
+- Zmiksuj mąkę, mleko, jajka, 2 łyżki oleju, szczyptę soli i 100 ml wody na gładkie ciasto. Odstaw na 10 minut.
+- Smaż cienkie naleśniki na mocno rozgrzanej, lekko natłuszczonej patelni, po około minucie z każdej strony.
+- Posmaruj dżemem, twarogiem lub masłem orzechowym i zwiń.
+
+= Naleśniki ze szpinakiem i fetą | obiad | 45 | 3
+mąka: 200 g; mleko: 350 ml; jajka: 2 szt.; szpinak: 300 g; feta: 150 g; czosnek: 2 ząbki ?; olej lub oliwa: 3 łyżki; sól; pieprz
+- Zmiksuj mąkę, mleko, jajka, łyżkę oleju i szczyptę soli. Usmaż cienkie naleśniki.
+- Podsmaż na oleju posiekany czosnek, dodaj szpinak i smaż, aż odparuje woda. Zdejmij z ognia i wmieszaj pokruszoną fetę, dopraw pieprzem.
+- Nałóż farsz na naleśniki, złóż i podsmaż jeszcze po minucie z każdej strony.
+
+= Placuszki bananowe | śniadanie, deser | 15 | 1
+banany: 1 szt.; jajka: 2 szt.; płatki owsiane/mąka: 3 łyżki; olej lub oliwa: 1 łyżka; jogurt naturalny: 2 łyżki ?
+- Rozgnieć banana widelcem, wymieszaj z jajkami i płatkami owsianymi lub mąką.
+- Smaż małe placuszki na oleju na średnim ogniu, po 2 minuty z każdej strony. Podawaj z jogurtem.
+
+= Racuchy z jabłkami | deser, śniadanie, obiad | 25 | 3
+mąka: 250 g; kefir: 250 ml; jajka: 1 szt.; jabłka: 2 szt.; proszek do pieczenia: 1 łyżeczka; cukier: 2 łyżki; olej lub oliwa: 4 łyżki; sól
+- Wymieszaj mąkę, proszek do pieczenia, cukier i szczyptę soli. Dodaj kefir i jajko, wymieszaj na gęste ciasto.
+- Dodaj jabłka pokrojone w cienkie plasterki.
+- Smaż łyżką małe placki na oleju, po 3 minuty z każdej strony na średnim ogniu.
+
+= Twarożek ze szczypiorkiem | śniadanie, kolacja | 5 | 2
+twaróg: 200 g; śmietana: 2 łyżki; szczypiorek/rzodkiewki: 2 łyżki; sól; pieprz; chleb: 4 kromki
+- Rozgnieć twaróg ze śmietaną.
+- Dodaj szczypiorek lub posiekane rzodkiewki, sól i pieprz. Podawaj na chlebie.
+
+= Zapiekanki z pieczarkami | kolacja, obiad | 30 | 2
+bułki/chleb: 2 szt.; pieczarki: 250 g; cebula: 1 szt.; ser żółty: 120 g; olej lub oliwa: 1 łyżka; ketchup: do podania ?; sól; pieprz
+- Podsmaż na oleju posiekaną cebulę i pieczarki, aż odparuje woda. Dopraw solą i pieprzem.
+- Przekrój bułki lub weź kromki chleba, nałóż farsz i posyp startym serem.
+- Piecz w 200°C 8–10 minut. Podawaj z ketchupem.
+
+= Tosty z serem i szynką | śniadanie, kolacja | 10 | 1
+chleb: 4 kromki; ser żółty: 2 plastry; szynka: 2 plastry; masło: 1 łyżka ?; ketchup: do podania ?
+- Złóż kanapki z chleba, sera i szynki, posmaruj z zewnątrz masłem.
+- Smaż na patelni pod przykryciem po 3 minuty z każdej strony albo zapiecz w tosterze. Podawaj z ketchupem.
+
+= Grzanki z pomidorami i mozzarellą | kolacja, śniadanie | 15 | 2
+chleb/bułki: 4 kromki; pomidory: 2 szt. !; mozzarella: 125 g; czosnek: 1 ząbek ?; olej lub oliwa: 1 łyżka; bazylia: kilka listków ?; sól
+- Opiecz chleb lub bułki w 200°C 5 minut i natrzyj czosnkiem.
+- Ułóż plastry pomidorów i mozzarelli, posól, skrop oliwą i zapiekaj kolejne 5 minut. Posyp bazylią.
+
+= Tosty z awokado i jajkiem | śniadanie | 15 | 1
+chleb: 2 kromki; awokado: 1 szt.; jajka: 2 szt.; cytryna: 1 łyżeczka soku; chili: szczypta ?; sól
+- Ugotuj jajka: 6–7 minut od zagotowania wody. Ostudź i obierz.
+- Rozgnieć awokado z sokiem z cytryny i solą, nałóż na opieczony chleb.
+- Połóż na wierzchu połówki jajek i posyp chili.
+
+= Pasta z tuńczyka | śniadanie, kolacja | 10 | 2
+tuńczyk: 1 puszka; majonez/jogurt naturalny: 2 łyżki; kukurydza: 3 łyżki ?; cebula: 1/2 szt. ?; pieprz; chleb: 4 kromki
+- Odsącz tuńczyka i rozgnieć z majonezem lub jogurtem.
+- Dodaj kukurydzę, drobno posiekaną cebulę i pieprz. Podawaj na chlebie.
+
+= Hummus | kolacja, śniadanie | 10 | 4
+ciecierzyca: 1 puszka !; cytryna: 2 łyżki soku !; czosnek: 1 ząbek; olej lub oliwa: 4 łyżki; kumin: 1/2 łyżeczki ?; sezam: 2 łyżki ?; sól
+- Odsącz ciecierzycę, zachowaj trochę zalewy.
+- Zmiksuj z sokiem z cytryny, czosnkiem, kuminem, sezamem, oliwą i solą. Dolewaj zalewę po łyżce, aż masa będzie gładka.
+
+= Wrap z kurczakiem | obiad, kolacja | 25 | 2
+tortilla: 2 szt.; pierś z kurczaka: 250 g; sałata: garść; pomidory: 1 szt. !; jogurt naturalny/majonez: 3 łyżki; czosnek: 1 ząbek ?; papryka w proszku: 1 łyżeczka; olej lub oliwa: 1 łyżka; sól
+- Pokrój kurczaka w paski, posól, obtocz w papryce w proszku i smaż na oleju 7–8 minut, aż w środku nie będzie różowy.
+- Wymieszaj jogurt lub majonez z przeciśniętym czosnkiem.
+- Podgrzej tortille na suchej patelni, nałóż sos, sałatę, pokrojonego pomidora i kurczaka, zwiń.
+
+= Quesadilla z kurczakiem i kukurydzą | obiad, kolacja | 25 | 2
+tortilla: 4 szt.; pierś z kurczaka: 200 g; ser żółty: 150 g; kukurydza: 4 łyżki; papryka: 1/2 szt. ?; papryka w proszku: 1 łyżeczka; olej lub oliwa: 1 łyżka; sól
+- Pokrój kurczaka w drobną kostkę, przypraw solą i papryką w proszku, smaż na oleju z pokrojoną papryką 7 minut, aż mięso będzie białe w środku.
+- Na tortilli rozłóż starty ser, kurczaka i kukurydzę, przykryj drugą tortillą.
+- Smaż na suchej patelni po 2–3 minuty z każdej strony, aż ser się stopi.
+
+= Quesadilla z fasolą | obiad, kolacja | 20 | 2
+tortilla: 4 szt.; fasola: 1 puszka; ser żółty: 150 g; cebula: 1/2 szt.; kumin: 1/2 łyżeczki ?; chili: szczypta ?; olej lub oliwa: 1 łyżka; śmietana: do podania ?; sól
+- Podsmaż na oleju posiekaną cebulę, dodaj odsączoną fasolę, kumin, chili i sól. Lekko rozgnieć.
+- Rozłóż na tortillach z serem, przykryj drugimi i smaż na suchej patelni po 2–3 minuty z każdej strony. Podawaj ze śmietaną.
+
+= Pizza z tortilli | kolacja | 15 | 1
+tortilla: 1 szt.; koncentrat pomidorowy: 1 łyżka; mozzarella: 60 g; szynka/pieczarki: 2 plastry ?; oregano: 1/2 łyżeczki
+- Posmaruj tortillę koncentratem pomidorowym i posyp oregano.
+- Dodaj mozzarellę oraz szynkę lub cienko pokrojone pieczarki.
+- Piecz w 200°C 7–8 minut.
+
+= Pizza domowa | obiad, kolacja | 100 | 3
+mąka: 400 g; drożdże: 7 g suchych lub 20 g świeżych; pomidory z puszki: 200 g; mozzarella: 200 g; oregano: 1 łyżeczka; szynka/pieczarki/kiełbasa: 100 g ?; olej lub oliwa: 2 łyżki; cukier: 1 łyżeczka; sól
+- Rozpuść drożdże i cukier w 250 ml letniej wody. Wymieszaj z mąką, łyżeczką soli i oliwą, wyrabiaj 8 minut.
+- Przykryj i zostaw w cieple na godzinę, aż ciasto podwoi objętość.
+- Rozwałkuj na blasze, posmaruj pomidorami z puszki wymieszanymi z oregano i solą, dodaj mozzarellę i szynkę, pieczarki lub kiełbasę.
+- Piecz w 240°C 10–14 minut.
+
+= Tarta z ciasta francuskiego z warzywami | obiad, kolacja | 40 | 3
+ciasto francuskie: 1 opakowanie; cukinia/papryka/szpinak: 300 g; feta/ser żółty/ser pleśniowy: 150 g; jajka: 2 szt.; śmietana: 3 łyżki; sól; pieprz
+- Rozwiń ciasto francuskie na blasze i zagnij brzegi.
+- Podsmaż krótko cukinię, paprykę lub szpinak, rozłóż na cieście i posyp fetą, serem żółtym lub pleśniowym.
+- Zalej jajkami roztrzepanymi ze śmietaną, solą i pieprzem. Piecz w 200°C 25 minut.
+
+= Spaghetti bolognese | obiad | 45 | 4
+makaron: 400 g; mięso mielone: 400 g; pomidory z puszki: 400 g; cebula: 1 szt.; czosnek: 2 ząbki ?; marchew: 1 szt. ?; koncentrat pomidorowy: 1 łyżka ?; oregano: 1 łyżeczka; parmezan: do posypania ?; olej lub oliwa: 2 łyżki; sól; pieprz
+- Podsmaż na oleju posiekaną cebulę i startą marchew. Dodaj czosnek i mięso mielone, smaż, aż mięso całkiem straci różowy kolor.
+- Dodaj pomidory z puszki, koncentrat, oregano, sól i pieprz. Gotuj na małym ogniu co najmniej 20 minut.
+- Ugotuj makaron według opakowania, wymieszaj z sosem i posyp parmezanem.
+
+= Spaghetti carbonara | obiad, kolacja | 20 | 2
+makaron: 200 g; boczek: 120 g; jajka: 2 szt.; parmezan: 50 g; pieprz; sól
+- Ugotuj makaron, zachowaj pół szklanki wody.
+- Wytop pokrojony boczek na chrupko. Roztrzep jajka z parmezanem i dużą ilością pieprzu.
+- Zdejmij patelnię z ognia, dodaj makaron do boczku, wlej jajka i szybko mieszaj, dolewając gorącą wodę z makaronu, aż powstanie kremowy sos. Sól dodaj na końcu, jeśli trzeba.
+
+= Makaron z czosnkiem i oliwą | obiad, kolacja | 15 | 2
+makaron: 200 g; czosnek: 4 ząbki; olej lub oliwa: 5 łyżek; chili: szczypta ?; natka pietruszki: 2 łyżki ?; parmezan: do posypania ?; sól
+- Ugotuj makaron, zachowaj pół szklanki wody.
+- Podgrzewaj na małym ogniu oliwę z czosnkiem w plasterkach i chili, aż czosnek lekko się zezłoci.
+- Wymieszaj z makaronem i odrobiną wody z gotowania. Posyp natką i parmezanem, dosól.
+
+= Makaron z tuńczykiem i pomidorami | obiad, kolacja | 20 | 2
+makaron: 200 g; tuńczyk: 1 puszka; pomidory z puszki: 400 g; cebula: 1 szt.; czosnek: 1 ząbek ?; oliwki: garść ?; oregano: 1/2 łyżeczki; olej lub oliwa: 1 łyżka; sól
+- Podsmaż na oleju cebulę i czosnek, wlej pomidory z puszki, dodaj oregano i sól, gotuj 10 minut.
+- Dodaj odsączonego tuńczyka i oliwki, podgrzej.
+- Wymieszaj z ugotowanym makaronem.
+
+= Makaron ze szpinakiem w sosie śmietanowym | obiad | 20 | 2
+makaron: 200 g; szpinak: 250 g; śmietanka: 150 ml; czosnek: 2 ząbki ?; feta/parmezan: 80 g ?; masło: 1 łyżka; sól; pieprz
+- Podsmaż na maśle posiekany czosnek, dodaj szpinak i smaż, aż zmięknie i odparuje woda.
+- Wlej śmietankę, gotuj 3 minuty, dopraw solą i pieprzem.
+- Wymieszaj z ugotowanym makaronem, posyp fetą lub parmezanem.
+
+= Makaron z kurczakiem i brokułem | obiad | 30 | 3
+makaron: 250 g; pierś z kurczaka: 300 g; brokuł: 1 szt.; śmietanka: 200 ml; czosnek: 2 ząbki ?; ser żółty: 50 g ?; olej lub oliwa: 2 łyżki; sól; pieprz
+- Ugotuj makaron, na ostatnie 4 minuty dorzuć różyczki brokułu. Odcedź.
+- Pokrój kurczaka w kostkę, posól i smaż na oleju 7–8 minut, aż w środku nie będzie różowy. Dodaj czosnek na ostatnią minutę.
+- Wlej śmietankę, dodaj ser i pieprz, zagotuj i wymieszaj z makaronem i brokułem.
+
+= Makaron z pesto i kurczakiem | obiad, kolacja | 25 | 2
+makaron: 200 g; pesto: 3 łyżki; pierś z kurczaka: 250 g; suszone pomidory: 4 szt. ?; parmezan: do posypania ?; olej lub oliwa: 1 łyżka; sól
+- Pokrój kurczaka w kostkę, posól i smaż na oleju 7–8 minut, aż w środku nie będzie różowy.
+- Ugotuj makaron, zachowaj kilka łyżek wody.
+- Wymieszaj makaron z pesto, wodą z gotowania, kurczakiem i pokrojonymi suszonymi pomidorami. Posyp parmezanem.
+
+= Makaron z pieczarkami | obiad, kolacja | 25 | 2
+makaron: 200 g; pieczarki: 300 g; cebula: 1 szt.; śmietana: 150 g; natka pietruszki: 1 łyżka ?; masło: 1 łyżka; sól; pieprz
+- Podsmaż na maśle posiekaną cebulę, dodaj pokrojone pieczarki i smaż, aż odparuje woda.
+- Zahartuj śmietanę kilkoma łyżkami gorącej wody z makaronu, wlej na patelnię, dopraw solą i pieprzem.
+- Wymieszaj z ugotowanym makaronem i posyp natką.
+
+= Makaron z cukinią i fetą | obiad, kolacja | 20 | 2
+makaron: 200 g; cukinia: 1 szt.; feta: 100 g; czosnek: 2 ząbki ?; cytryna: 1 łyżka soku ?; olej lub oliwa: 2 łyżki; sól; pieprz
+- Podsmaż na oliwie cukinię w półplasterkach, aż się zrumieni. Dodaj czosnek na ostatnią minutę.
+- Wymieszaj z ugotowanym makaronem, pokruszoną fetą i sokiem z cytryny. Dopraw solą i pieprzem.
+
+= Makaron z białym serem | obiad | 15 | 2
+makaron: 200 g; twaróg: 200 g; masło: 1 łyżka; cukier: 2 łyżki ?; śmietana: 2 łyżki ?
+- Ugotuj makaron, odcedź i wymieszaj z masłem.
+- Posyp pokruszonym twarogiem i cukrem, polej śmietaną.
+
+= Łazanki z kapustą i kiełbasą | obiad | 50 | 4
+makaron: 300 g; kapusta kiszona/kapusta: 500 g; kiełbasa: 200 g; cebula: 1 szt.; pieczarki: 200 g ?; olej lub oliwa: 2 łyżki; sól; pieprz
+- Podsmaż na oleju cebulę, pokrojoną kiełbasę i pieczarki.
+- Dodaj posiekaną kapustę kiszoną lub białą, podlej szklanką wody i duś 30 minut pod przykryciem.
+- Wymieszaj z ugotowanym makaronem, dopraw solą i dużą ilością pieprzu.
+
+= Zapiekanka makaronowa z szynką | obiad | 45 | 4
+makaron: 300 g; szynka: 200 g; ser żółty: 200 g; jajka: 2 szt.; śmietana: 200 g; groszek/kukurydza: 4 łyżki ?; pieprz; sól
+- Ugotuj makaron o 2 minuty krócej, niż każe opakowanie.
+- Wymieszaj z pokrojoną szynką, połową startego sera, groszkiem lub kukurydzą oraz jajkami roztrzepanymi ze śmietaną, solą i pieprzem.
+- Przełóż do naczynia, posyp resztą sera i piecz w 190°C 25 minut.
+
+= Gnocchi z sosem pomidorowym i mozzarellą | obiad, kolacja | 25 | 2
+gnocchi: 500 g; pomidory z puszki: 400 g; mozzarella: 125 g; czosnek: 2 ząbki ?; bazylia: kilka listków ?; olej lub oliwa: 1 łyżka; sól
+- Podsmaż na oliwie czosnek, wlej pomidory z puszki, posól i gotuj 10 minut.
+- Ugotuj gnocchi, wyjmij, gdy wypłyną, i wymieszaj z sosem.
+- Dodaj porwaną mozzarellę, przykryj na 2 minuty, aż się stopi. Posyp bazylią.
+
+= Kotlety mielone | obiad | 40 | 4
+mięso mielone: 500 g; cebula: 1 szt.; jajka: 1 szt.; bułka tarta: 6 łyżek; olej lub oliwa: 6 łyżek; majeranek: 1 łyżeczka ?; sól; pieprz
+- Wymieszaj mięso mielone z drobno posiekaną cebulą, jajkiem, 3 łyżkami bułki tartej, majerankiem, solą, pieprzem i 3 łyżkami wody.
+- Uformuj kotlety i obtocz w reszcie bułki tartej.
+- Smaż na oleju po 6–7 minut z każdej strony na średnim ogniu, aż w środku nie będą różowe.
+
+= Kotlet schabowy | obiad | 30 | 4
+wieprzowina: 4 plastry schabu; jajka: 2 szt.; mąka: 4 łyżki; bułka tarta: 8 łyżek; olej lub oliwa: 8 łyżek; sól; pieprz
+- Rozbij wieprzowinę na cienkie kotlety, oprósz solą i pieprzem.
+- Obtocz kolejno w mące, roztrzepanych jajkach i bułce tartej.
+- Smaż na rozgrzanym oleju po 3–4 minuty z każdej strony na złoto.
+
+= Panierowany filet z kurczaka | obiad | 25 | 2
+pierś z kurczaka: 400 g; jajka: 1 szt.; mąka: 2 łyżki; bułka tarta: 5 łyżek; olej lub oliwa: 5 łyżek; sól; pieprz
+- Przekrój pierś z kurczaka na cienkie filety, lekko rozbij, posól i popieprz.
+- Obtocz w mące, roztrzepanym jajku i bułce tartej.
+- Smaż na oleju po 4 minuty z każdej strony, aż w środku mięso będzie białe.
+
+= Kurczak curry z ryżem | obiad | 35 | 3
+pierś z kurczaka: 400 g; ryż: 200 g; mleko kokosowe/śmietanka: 400 ml; curry: 1 łyżka; cebula: 1 szt.; czosnek: 2 ząbki ?; papryka/marchew: 1 szt. ?; imbir: 1 łyżeczka ?; olej lub oliwa: 1 łyżka; sól
+- Podsmaż na oleju cebulę, czosnek i imbir, dodaj curry i smaż pół minuty.
+- Dodaj kurczaka w kostce oraz pokrojoną paprykę lub marchew, smaż 5 minut.
+- Wlej mleko kokosowe lub śmietankę, posól i gotuj 12–15 minut, aż mięso będzie w środku białe. Podawaj z ugotowanym ryżem.
+
+= Kurczak z ryżem i warzywami z patelni | obiad | 35 | 2
+pierś z kurczaka: 300 g; ryż: 150 g; włoszczyzna/marchew/papryka: 300 g; sos sojowy: 3 łyżki; czosnek: 2 ząbki ?; jajka: 1 szt. ?; olej lub oliwa: 2 łyżki
+- Ugotuj ryż i ostudź.
+- Smaż na oleju kurczaka w kostce 7 minut, aż będzie biały w środku. Dodaj włoszczyznę, marchew lub paprykę oraz czosnek i smaż 5 minut na dużym ogniu.
+- Dodaj ryż i sos sojowy. Wbij jajko i mieszaj, aż całkiem się zetnie.
+
+= Pieczone udka z ziemniakami | obiad | 75 | 3
+kurczak z kością: 6 podudzi lub 3 uda; ziemniaki: 800 g; czosnek: 3 ząbki; papryka w proszku: 2 łyżeczki; majeranek: 1 łyżeczka; olej lub oliwa: 3 łyżki; sól; pieprz
+- Wymieszaj olej z papryką w proszku, majerankiem, przeciśniętym czosnkiem, solą i pieprzem.
+- Obtocz w tym kurczaka oraz ziemniaki pokrojone w ósemki, rozłóż na blasze.
+- Piecz w 190°C 50–60 minut. Sok wypływający z mięsa przy kości ma być przezroczysty, nie różowy.
+
+= Kurczak w miodzie i musztardzie | obiad | 40 | 3
+kurczak: 600 g; miód: 2 łyżki !; musztarda: 2 łyżki; czosnek: 2 ząbki ?; olej lub oliwa: 1 łyżka; sól; ryż/ziemniaki: do podania ?
+- Wymieszaj miód, musztardę, przeciśnięty czosnek, olej i sól.
+- Obtocz kurczaka i piecz w 190°C: piersi 25 minut, uda 45–50 minut, aż w środku nie będą różowe.
+- Podawaj z ryżem lub ziemniakami.
+
+= Gulasz wieprzowy | obiad | 100 | 4
+wieprzowina: 600 g; cebula: 2 szt.; papryka: 1 szt. ?; koncentrat pomidorowy: 2 łyżki; mąka: 1 łyżka; papryka w proszku: 1 łyżka; bulion: 600 ml; liść laurowy: 2 szt.; ziele angielskie: 3 szt.; olej lub oliwa: 2 łyżki; sól; pieprz
+- Pokrój wieprzowinę w kostkę, oprósz mąką i obsmaż partiami na oleju.
+- Dodaj cebulę i smaż 5 minut. Wsyp paprykę w proszku, wlej bulion, dodaj liść laurowy i ziele angielskie.
+- Duś pod przykryciem 70 minut, na ostatnie 20 dodaj pokrojoną paprykę i koncentrat. Dopraw solą i pieprzem.
+
+= Gulasz wołowy | obiad | 150 | 4
+wołowina: 600 g !; cebula: 2 szt.; marchew: 1 szt.; czosnek: 2 ząbki ?; koncentrat pomidorowy: 2 łyżki; bulion: 700 ml; papryka w proszku: 1 łyżka; liść laurowy: 2 szt.; mąka: 1 łyżka; olej lub oliwa: 2 łyżki; sól; pieprz
+- Oprósz wołowinę w kostce mąką i mocno obsmaż na oleju, partiami.
+- Dodaj cebulę, marchew i czosnek, po 5 minutach paprykę w proszku i koncentrat.
+- Wlej bulion, wrzuć liść laurowy i duś pod przykryciem około 2 godzin, aż mięso będzie miękkie. Dopraw solą i pieprzem.
+
+= Chili con carne | obiad | 50 | 4
+mięso mielone: 400 g; fasola: 1 puszka; pomidory z puszki: 400 g; kukurydza: 1/2 puszki ?; cebula: 1 szt.; czosnek: 2 ząbki ?; chili: 1 łyżeczka; kumin: 1 łyżeczka ?; olej lub oliwa: 1 łyżka; sól; ryż/tortilla/chleb: do podania ?
+- Podsmaż na oleju cebulę i czosnek, dodaj mięso mielone i smaż, aż całkiem straci różowy kolor.
+- Wsyp chili i kumin, wlej pomidory z puszki, posól i gotuj 25 minut.
+- Dodaj odsączoną fasolę i kukurydzę, gotuj 5 minut. Podawaj z ryżem, tortillą lub chlebem.
+
+= Leczo | obiad | 45 | 4
+papryka: 3 szt.; cukinia: 1 szt.; pomidory z puszki/pomidory: 400 g; cebula: 2 szt.; kiełbasa: 200 g ?; czosnek: 2 ząbki ?; papryka w proszku: 1 łyżeczka; olej lub oliwa: 2 łyżki; sól; pieprz
+- Podsmaż na oleju cebulę i kiełbasę w półplasterkach.
+- Dodaj pokrojoną paprykę, po 5 minutach cukinię, czosnek i paprykę w proszku.
+- Dodaj pomidory, posól, popieprz i duś 20 minut pod przykryciem.
+
+= Kopytka | obiad | 60 | 4
+ziemniaki: 1 kg; mąka: 250 g; jajka: 1 szt.; masło/boczek: 2 łyżki ?; sól
+- Ugotuj ziemniaki, przeciśnij przez praskę i całkiem ostudź.
+- Zagnieć z mąką, jajkiem i łyżeczką soli, uformuj wałki i pokrój ukośnie.
+- Gotuj partiami w osolonej wodzie 2 minuty od wypłynięcia. Podawaj z masłem lub skwarkami z boczku.
+
+= Placki ziemniaczane | obiad, kolacja | 40 | 3
+ziemniaki: 1 kg; cebula: 1 szt.; jajka: 1 szt.; mąka: 3 łyżki; olej lub oliwa: 8 łyżek; śmietana: do podania ?; sól; pieprz
+- Zetrzyj ziemniaki i cebulę, odciśnij nadmiar soku.
+- Wymieszaj z jajkiem, mąką, solą i pieprzem.
+- Smaż cienkie placki na rozgrzanym oleju po 3–4 minuty z każdej strony. Podawaj ze śmietaną.
+
+= Placki z cukinii | obiad, kolacja | 30 | 2
+cukinia: 2 szt. !; jajka: 2 szt.; mąka: 5 łyżek; ser żółty/feta: 60 g ?; czosnek: 1 ząbek ?; olej lub oliwa: 4 łyżki; jogurt naturalny: do podania ?; sól; pieprz
+- Zetrzyj cukinię na grubych oczkach, posól, odczekaj 10 minut i mocno odciśnij.
+- Wymieszaj z jajkami, mąką, czosnkiem, serem lub fetą i pieprzem.
+- Smaż placuszki na oleju po 3 minuty z każdej strony. Podawaj z jogurtem.
+
+= Zapiekanka ziemniaczana z kiełbasą | obiad | 80 | 4
+ziemniaki: 1 kg; kiełbasa: 250 g; cebula: 1 szt.; śmietana: 250 g; jajka: 2 szt.; ser żółty: 120 g; olej lub oliwa: 1 łyżka; sól; pieprz
+- Gotuj ziemniaki w plasterkach 8 minut w osolonej wodzie. Podsmaż na oleju kiełbasę z cebulą.
+- Ułóż warstwami w naczyniu, zalej śmietaną roztrzepaną z jajkami, solą i pieprzem, posyp serem.
+- Piecz w 180°C 45 minut.
+
+= Ziemniaki pieczone z twarożkiem | obiad, kolacja | 60 | 2
+ziemniaki: 4 duże szt.; twaróg: 200 g; śmietana: 3 łyżki; szczypiorek: 2 łyżki ?; czosnek: 1 ząbek ?; olej lub oliwa: 1 łyżka; sól; pieprz
+- Umyj ziemniaki, nakłuj widelcem, natrzyj olejem i solą. Piecz w 200°C 45–55 minut, aż będą miękkie.
+- Wymieszaj twaróg ze śmietaną, szczypiorkiem, przeciśniętym czosnkiem, solą i pieprzem.
+- Natnij ziemniaki i napełnij twarożkiem.
+
+= Frytki z piekarnika | kolacja, obiad | 45 | 2
+ziemniaki: 700 g; olej lub oliwa: 2 łyżki; papryka w proszku: 1 łyżeczka; sól; ketchup/majonez: do podania ?
+- Pokrój ziemniaki w słupki, wypłucz i bardzo dokładnie osusz.
+- Wymieszaj z olejem i papryką w proszku, rozłóż w jednej warstwie i piecz w 220°C 30–35 minut, w połowie obracając.
+- Posól po upieczeniu. Podawaj z ketchupem lub majonezem.
+
+= Ryba smażona z ziemniakami | obiad | 35 | 2
+biała ryba: 400 g; mąka: 3 łyżki; ziemniaki: 600 g; masło: 1 łyżka; cytryna: 1/2 szt. ?; koperek: 1 łyżka ?; olej lub oliwa: 3 łyżki; sól; pieprz
+- Ugotuj ziemniaki w osolonej wodzie.
+- Osusz rybę, posól, popieprz i obtocz w mące. Smaż na oleju z masłem po 3–4 minuty z każdej strony, aż mięso będzie się łatwo rozdzielać.
+- Podawaj z ziemniakami, koperkiem i cytryną.
+
+= Łosoś z piekarnika z brokułem | obiad | 30 | 2
+łosoś: 300 g; brokuł: 1 szt.; cytryna: 1/2 szt.; czosnek: 1 ząbek ?; olej lub oliwa: 2 łyżki; sól; pieprz; ryż: 100 g ?
+- Wymieszaj różyczki brokułu z połową oliwy i solą, piecz w 200°C 8 minut.
+- Dołóż łososia skropionego oliwą i sokiem z cytryny, z czosnkiem, solą i pieprzem. Piecz jeszcze 12–15 minut, aż będzie się rozdzielał widelcem.
+- Podawaj z ryżem.
+
+= Krewetki z czosnkiem | kolacja, obiad | 15 | 2
+krewetki: 300 g; czosnek: 4 ząbki; masło: 2 łyżki; chili: szczypta ?; cytryna: 1 łyżka soku; natka pietruszki: 2 łyżki ?; bułki/makaron: do podania ?; sól
+- Rozmroź i osusz krewetki.
+- Rozpuść masło, podsmaż chwilę czosnek i chili. Dodaj krewetki i smaż po 2 minuty z każdej strony, aż będą całe różowe i jędrne.
+- Dodaj sok z cytryny, natkę i sól. Podawaj z bułką lub makaronem.
+
+= Risotto z pieczarkami | obiad | 40 | 2
+ryż: 180 g; pieczarki: 250 g; cebula: 1 szt.; bulion: 800 ml; parmezan: 40 g; masło: 2 łyżki; pieprz; sól
+- Podsmaż na łyżce masła cebulę, dodaj pieczarki i smaż, aż odparuje woda.
+- Wsyp ryż i smaż minutę. Dolewaj gorący bulion po chochli, mieszając, przez około 20 minut.
+- Gdy ryż będzie miękki i kremowy, wmieszaj resztę masła i parmezan. Dopraw pieprzem i solą.
+
+= Ryż smażony z jajkiem | obiad, kolacja | 20 | 2
+ryż: 180 g; jajka: 3 szt.; marchew/groszek/kukurydza: 150 g; sos sojowy: 3 łyżki; szczypiorek/cebula: 2 łyżki; czosnek: 1 ząbek ?; olej lub oliwa: 2 łyżki
+- Ugotuj ryż i ostudź. Ryż z poprzedniego dnia trzymany w lodówce sprawdzi się najlepiej.
+- Zetnij roztrzepane jajka na oleju i odłóż. Podsmaż marchew, groszek lub kukurydzę z czosnkiem.
+- Dodaj ryż i smaż na dużym ogniu 4 minuty, wlej sos sojowy, dorzuć jajka oraz szczypiorek lub cebulę.
+
+= Ryż z jabłkami i cynamonem | obiad, deser | 35 | 3
+ryż: 200 g; jabłka: 4 szt.; mleko: 400 ml ?; cukier: 2 łyżki; cynamon: 1 łyżeczka; masło: 1 łyżka
+- Ugotuj ryż w mleku rozcieńczonym wodą albo w samej wodzie, aż będzie miękki.
+- Zetrzyj jabłka i duś z masłem, cukrem i cynamonem 8 minut.
+- Podawaj ryż z ciepłymi jabłkami.
+
+= Kasza gryczana z pieczarkami | obiad | 30 | 2
+kasza gryczana: 150 g; pieczarki: 300 g; cebula: 1 szt.; śmietana: 3 łyżki ?; koperek: 1 łyżka ?; masło: 1 łyżka; sól; pieprz
+- Ugotuj kaszę gryczaną według opakowania.
+- Podsmaż na maśle cebulę i pieczarki, dopraw solą i pieprzem, dodaj śmietanę i podgrzej.
+- Podawaj sos na kaszy, posyp koperkiem.
+
+= Kaszotto z pęczaku z warzywami | obiad | 45 | 3
+kasza jęczmienna: 200 g; włoszczyzna/marchew: 200 g; pieczarki: 150 g ?; cebula: 1 szt.; bulion: 700 ml; ser żółty/parmezan: 50 g ?; olej lub oliwa: 1 łyżka; pieprz
+- Podsmaż na oleju cebulę, startą włoszczyznę lub marchew i pieczarki.
+- Wsyp kaszę jęczmienną, wlej bulion i gotuj pod przykryciem 30 minut, mieszając od czasu do czasu.
+- Wmieszaj ser lub parmezan i dopraw pieprzem.
+
+= Kuskus z pieczonymi warzywami | obiad, kolacja | 40 | 2
+kuskus: 150 g; cukinia/bakłażan: 1 szt.; papryka: 1 szt.; cebula: 1 szt.; feta: 80 g ?; cytryna: 1 łyżka soku ?; olej lub oliwa: 3 łyżki; sól; pieprz
+- Pokrój cukinię lub bakłażana, paprykę i cebulę, wymieszaj z oliwą, solą i pieprzem. Piecz w 200°C 25 minut.
+- Zalej kuskus wrzątkiem 1 cm ponad poziom, przykryj na 5 minut i spulchnij widelcem.
+- Wymieszaj z warzywami, fetą i sokiem z cytryny.
+
+= Kotlety z ciecierzycy | obiad, kolacja | 30 | 2
+ciecierzyca: 1 puszka; cebula: 1/2 szt.; czosnek: 1 ząbek ?; bułka tarta/mąka: 4 łyżki; jajka: 1 szt.; kumin: 1 łyżeczka ?; natka pietruszki: 2 łyżki ?; olej lub oliwa: 4 łyżki; sól
+- Odsącz ciecierzycę i rozgnieć widelcem, zostawiając trochę grudek.
+- Wymieszaj z drobno posiekaną cebulą, czosnkiem, jajkiem, bułką tartą lub mąką, kuminem, natką i solą.
+- Uformuj kotleciki i smaż na oleju po 3–4 minuty z każdej strony.
+
+= Curry z ciecierzycy | obiad | 30 | 3
+ciecierzyca: 1 puszka; mleko kokosowe: 400 ml; pomidory z puszki: 200 g ?; szpinak: 100 g ?; cebula: 1 szt.; czosnek: 2 ząbki ?; curry: 1 łyżka; imbir: 1 łyżeczka ?; olej lub oliwa: 1 łyżka; sól; ryż: 200 g
+- Podsmaż na oleju cebulę, czosnek i imbir, dodaj curry i smaż pół minuty.
+- Dodaj mleko kokosowe, pomidory z puszki i odsączoną ciecierzycę, posól i gotuj 15 minut.
+- Wmieszaj szpinak. Podawaj z ugotowanym ryżem.
+
+= Dhal z czerwonej soczewicy | obiad, zupa | 35 | 3
+soczewica: 200 g; pomidory z puszki: 200 g; cebula: 1 szt.; czosnek: 2 ząbki ?; curry/kumin: 1 łyżka; kurkuma: 1/2 łyżeczki ?; imbir: 1 łyżeczka ?; mleko kokosowe: 200 ml ?; olej lub oliwa: 2 łyżki; sól; ryż: 200 g ?
+- Podsmaż na oleju cebulę, czosnek i imbir, dodaj curry lub kumin i kurkumę.
+- Wsyp wypłukaną soczewicę, wlej pomidory z puszki i 600 ml wody. Gotuj 20 minut, aż soczewica się rozpadnie.
+- Wlej mleko kokosowe, posól i zagotuj. Podawaj z ryżem.
+
+= Fasolka po bretońsku | obiad, kolacja | 40 | 4
+fasola: 2 puszki !; kiełbasa: 250 g; boczek: 100 g ?; cebula: 1 szt.; pomidory z puszki: 400 g; koncentrat pomidorowy: 1 łyżka ?; majeranek: 1 łyżka; papryka w proszku: 1 łyżeczka; olej lub oliwa: 1 łyżka; sól; pieprz
+- Podsmaż na oleju boczek, kiełbasę i cebulę.
+- Dodaj pomidory z puszki, koncentrat, majeranek i paprykę w proszku, gotuj 15 minut.
+- Dodaj odsączoną fasolę, gotuj 10 minut, dopraw solą i pieprzem.
+
+= Fasolka szparagowa z bułką tartą | obiad, kolacja | 20 | 2
+fasolka szparagowa: 500 g; bułka tarta: 4 łyżki; masło: 3 łyżki; sól; jajka: 2 szt. ?
+- Ugotuj fasolkę szparagową w osolonej wodzie, 8–12 minut.
+- Zrumień bułkę tartą na suchej patelni, dodaj masło i wymieszaj.
+- Polej fasolkę. Podawaj z jajkami sadzonymi.
+
+= Kalafior zapiekany z serem | obiad, kolacja | 40 | 3
+kalafior: 1 szt.; ser żółty: 150 g; śmietana: 200 g; jajka: 1 szt.; gałka muszkatołowa: szczypta ?; sól; pieprz
+- Gotuj różyczki kalafiora 6 minut w osolonej wodzie, odcedź.
+- Zalej w naczyniu śmietaną wymieszaną z jajkiem, solą, pieprzem i gałką muszkatołową, posyp serem.
+- Piecz w 190°C 20–25 minut.
+
+= Bigos szybki | obiad | 90 | 4
+kapusta kiszona: 700 g; kiełbasa: 300 g; boczek: 100 g ?; cebula: 1 szt.; koncentrat pomidorowy: 1 łyżka; liść laurowy: 2 szt.; ziele angielskie: 4 szt.; majeranek: 1 łyżeczka; olej lub oliwa: 1 łyżka; pieprz; cukier: 1 łyżeczka ?
+- Posiekaj kapustę kiszoną, zalej 2 szklankami wody, dodaj liść laurowy i ziele angielskie, gotuj 40 minut.
+- Podsmaż na oleju boczek, kiełbasę i cebulę, dodaj do kapusty.
+- Dodaj koncentrat, majeranek, pieprz i cukier, duś jeszcze 30 minut.
+
+= Gołąbki bez zawijania | obiad | 60 | 4
+mięso mielone: 500 g; ryż: 100 g; kapusta: 400 g; jajka: 1 szt.; cebula: 1 szt.; pomidory z puszki: 400 g; bułka tarta: 3 łyżki; olej lub oliwa: 3 łyżki; sól; pieprz
+- Ugotuj ryż. Drobno poszatkuj kapustę, posól, odczekaj 10 minut i odciśnij.
+- Wymieszaj mięso mielone, ryż, kapustę, jajko, cebulę, bułkę tartą, sól i pieprz. Uformuj kotlety i obsmaż na oleju.
+- Zalej pomidorami z puszki i duś pod przykryciem 30 minut, aż mięso w środku nie będzie różowe.
+
+= Klopsiki w sosie pomidorowym | obiad | 45 | 3
+mięso mielone: 400 g; bułka tarta: 4 łyżki; jajka: 1 szt.; pomidory z puszki: 400 g; cebula: 1 szt.; czosnek: 1 ząbek ?; oregano: 1 łyżeczka; olej lub oliwa: 2 łyżki; sól; pieprz; makaron/ryż/ziemniaki: do podania ?
+- Wymieszaj mięso mielone z bułką tartą, jajkiem, solą i pieprzem, uformuj małe kulki i obrumień na oleju. Odłóż.
+- Na tej samej patelni podsmaż cebulę i czosnek, wlej pomidory z puszki, dodaj oregano i sól.
+- Włóż klopsiki i duś 20 minut, aż w środku nie będą różowe. Podawaj z makaronem, ryżem lub ziemniakami.
+
+= Domowe burgery | obiad, kolacja | 25 | 2
+wołowina/mięso mielone: 350 g mielonej; bułki: 2 szt. !; ser żółty: 2 plastry ?; sałata: 2 liście ?; pomidory: 1 szt. ?; ogórki kiszone/cebula: do środka ?; ketchup/majonez/musztarda: do środka ?; olej lub oliwa: 1 łyżka; sól; pieprz
+- Uformuj z mielonej wołowiny lub mięsa mielonego dwa płaskie kotlety, posól i popieprz tuż przed smażeniem.
+- Smaż na oleju po 4–5 minut z każdej strony. Mięso mielone ma być w środku dobrze ścięte. Na koniec połóż ser.
+- Podgrzej bułki, włóż sałatę, pomidora, ogórki kiszone lub cebulę i ketchup, majonez albo musztardę.
+
+= Pierogi z patelni | obiad, kolacja | 15 | 2
+pierogi: 500 g; masło: 2 łyżki; cebula: 1 szt. ?; śmietana: do podania ?; sól
+- Ugotuj pierogi w osolonej wodzie: świeże 3 minuty od wypłynięcia, mrożone 5.
+- Podsmaż na maśle cebulę, dodaj pierogi i zrumień z obu stron. Podawaj ze śmietaną.
+
+= Rosół | zupa, obiad | 130 | 5
+kurczak z kością: 1 kg; włoszczyzna: 1 pęczek; cebula: 1 szt.; liść laurowy: 2 szt.; ziele angielskie: 4 szt.; makaron: 200 g; natka pietruszki: do posypania ?; sól; pieprz
+- Zalej kurczaka 2,5 l zimnej wody, powoli zagotuj i zbierz pianę.
+- Dodaj włoszczyznę, opaloną cebulę, liść laurowy, ziele angielskie i sól. Gotuj na najmniejszym ogniu 1,5–2 godziny, bez wrzenia.
+- Przecedź, dopraw pieprzem. Podawaj z ugotowanym makaronem i natką.
+
+= Pomidorowa | zupa, obiad | 30 | 4
+bulion: 1,2 l; pomidory z puszki/koncentrat pomidorowy: 500 g pomidorów lub 5 łyżek koncentratu; śmietana: 100 g; makaron/ryż: 150 g; bazylia: 1 łyżeczka ?; cukier: 1 łyżeczka ?; sól; pieprz
+- Zagotuj bulion z pomidorami z puszki lub koncentratem, gotuj 15 minut.
+- Zahartuj śmietanę kilkoma łyżkami gorącej zupy i wlej do garnka. Nie gotuj już mocno.
+- Dopraw solą, pieprzem, cukrem i bazylią. Podawaj z ugotowanym makaronem lub ryżem.
+
+= Ogórkowa | zupa, obiad | 45 | 4
+ogórki kiszone: 5 szt.; ziemniaki: 400 g; marchew/włoszczyzna: 2 szt.; bulion: 1,5 l; śmietana: 100 g ?; koperek: 2 łyżki ?; pieprz; masło: 1 łyżka
+- Gotuj w bulionie pokrojone ziemniaki oraz startą marchew lub włoszczyznę 15 minut.
+- Zetrzyj ogórki kiszone, podsmaż 5 minut na maśle i dodaj, gdy ziemniaki są miękkie. Gotuj 10 minut.
+- Wlej zahartowaną śmietanę, dopraw pieprzem i koperkiem.
+
+= Krupnik | zupa, obiad | 50 | 4
+kasza jęczmienna: 100 g; włoszczyzna/marchew: 250 g; ziemniaki: 300 g; bulion: 1,5 l; kiełbasa: 150 g ?; majeranek: 1 łyżeczka; pieprz
+- Zagotuj bulion z kaszą jęczmienną i pokrojoną włoszczyzną lub marchwią, gotuj 20 minut.
+- Dodaj ziemniaki w kostce i kiełbasę, gotuj kolejne 15 minut.
+- Dopraw majerankiem i pieprzem.
+
+= Zupa krem z dyni | zupa, kolacja | 40 | 4
+dynia: 1 kg; cebula: 1 szt.; czosnek: 2 ząbki ?; bulion: 800 ml; mleko kokosowe/śmietanka: 100 ml ?; imbir: 1 łyżeczka ?; olej lub oliwa: 2 łyżki; sól; pieprz
+- Podsmaż na oleju cebulę, czosnek i imbir. Dodaj dynię w kostce, smaż 5 minut.
+- Wlej bulion i gotuj 20 minut, aż dynia zmięknie.
+- Zmiksuj z mlekiem kokosowym lub śmietanką, dopraw solą i pieprzem.
+
+= Zupa krem z brokułów | zupa, kolacja | 30 | 3
+brokuł: 1 szt.; ziemniaki: 2 szt.; cebula: 1 szt.; bulion: 900 ml; śmietanka: 80 ml ?; chleb: na grzanki ?; masło: 1 łyżka; sól; pieprz
+- Podsmaż cebulę na maśle, dodaj ziemniaki w kostce i bulion, gotuj 10 minut.
+- Dodaj brokuł i gotuj 8 minut, aż będzie miękki.
+- Zmiksuj ze śmietanką, dopraw solą i pieprzem. Podawaj z grzankami z chleba.
+
+= Zupa pieczarkowa | zupa, obiad | 40 | 4
+pieczarki: 500 g; ziemniaki: 300 g; marchew: 1 szt. ?; cebula: 1 szt.; bulion: 1,3 l; śmietana: 100 g; masło: 1 łyżka; natka pietruszki: 1 łyżka ?; sól; pieprz
+- Podsmaż na maśle cebulę i pokrojone pieczarki.
+- Dodaj ziemniaki w kostce, startą marchew i bulion, gotuj 20 minut.
+- Wlej zahartowaną śmietanę, dopraw solą i pieprzem, posyp natką.
+
+= Zupa z soczewicy i pomidorów | zupa, obiad | 35 | 3
+soczewica: 180 g; pomidory z puszki: 400 g; marchew: 1 szt. ?; cebula: 1 szt.; czosnek: 2 ząbki ?; bulion: 800 ml; kumin/curry: 1 łyżeczka ?; olej lub oliwa: 1 łyżka; sól
+- Podsmaż na oleju cebulę, czosnek i startą marchew z kuminem lub curry.
+- Dodaj wypłukaną soczewicę, pomidory z puszki i bulion, gotuj 20 minut, aż soczewica zmięknie. Posól na końcu.
+
+= Barszcz ukraiński | zupa, obiad | 60 | 5
+burak: 3 szt.; ziemniaki: 300 g; kapusta: 200 g; marchew/włoszczyzna: 1 szt.; fasola: 1 puszka; bulion: 1,8 l; koncentrat pomidorowy: 1 łyżka; ocet/cytryna: 1 łyżka; śmietana: 100 g ?; sól; pieprz
+- Zetrzyj buraki i marchew lub włoszczyznę, zalej bulionem, dodaj ocet lub sok z cytryny i gotuj 15 minut.
+- Dodaj ziemniaki w kostce i poszatkowaną kapustę, gotuj 20 minut.
+- Dodaj odsączoną fasolę i koncentrat, gotuj 5 minut. Dopraw solą i pieprzem, podawaj ze śmietaną.
+
+= Kapuśniak | zupa, obiad | 70 | 5
+kapusta kiszona: 500 g; ziemniaki: 400 g; boczek/kiełbasa: 200 g; marchew: 1 szt.; cebula: 1 szt.; bulion: 1,5 l; liść laurowy: 2 szt.; ziele angielskie: 3 szt.; pieprz
+- Podsmaż boczek lub kiełbasę z cebulą.
+- Zalej bulionem, dodaj posiekaną kapustę kiszoną, liść laurowy i ziele angielskie, gotuj 30 minut.
+- Ziemniaki i marchew ugotuj osobno do miękkości, bo w kwaśnej zupie długo twardnieją, i dodaj na koniec. Dopraw pieprzem.
+
+= Zupa ziemniaczana | zupa, obiad | 40 | 4
+ziemniaki: 700 g; boczek/kiełbasa: 150 g ?; marchew/włoszczyzna: 1 szt.; cebula: 1 szt.; bulion: 1,3 l; majeranek: 1 łyżeczka; śmietana: 80 g ?; olej lub oliwa: 1 łyżka; sól; pieprz
+- Podsmaż na oleju boczek lub kiełbasę z cebulą.
+- Dodaj ziemniaki w kostce, pokrojoną marchew lub włoszczyznę i bulion, gotuj 20 minut.
+- Rozgnieć część ziemniaków, żeby zupa zgęstniała. Dopraw majerankiem, solą, pieprzem i śmietaną.
+
+= Zupa cebulowa z grzankami | zupa, kolacja | 60 | 3
+cebula: 6 szt. !; bulion: 1 l; masło: 2 łyżki; mąka: 1 łyżka; chleb/bułki: 3 kromki; ser żółty: 80 g; tymianek: 1/2 łyżeczki ?; sól; pieprz
+- Duś cebulę w piórkach na maśle, na małym ogniu, 30 minut, aż zbrązowieje.
+- Oprósz mąką, wlej bulion, dodaj tymianek i gotuj 15 minut. Dopraw solą i pieprzem.
+- Zapiecz chleb lub bułki z serem w 200°C 5 minut i połóż na zupie.
+
+= Chłodnik z botwinki lub buraków | zupa, obiad | 40 | 4
+burak: 3 szt.; kefir: 800 ml; ogórek: 2 szt.; rzodkiewki: 5 szt. ?; koperek/szczypiorek: 3 łyżki; jajka: 4 szt.; cytryna: 1 łyżka soku; sól
+- Zetrzyj buraki, zalej szklanką wody, gotuj 10 minut z sokiem z cytryny i całkiem ostudź.
+- Wymieszaj z kefirem, startym ogórkiem, rzodkiewkami, koperkiem lub szczypiorkiem i solą. Schłodź.
+- Podawaj z jajkami ugotowanymi na twardo.
+
+= Sałatka grecka | sałatka, kolacja | 15 | 2
+pomidory: 3 szt. !; ogórek: 1 szt.; feta: 150 g; cebula: 1/2 szt.; oliwki: garść ?; papryka: 1/2 szt. ?; oregano: 1 łyżeczka; olej lub oliwa: 3 łyżki; sól
+- Pokrój grubo pomidory, ogórka i paprykę, cebulę w cienkie piórka.
+- Dodaj oliwki, oliwę, oregano i odrobinę soli, na wierzchu połóż fetę.
+
+= Sałatka z tuńczykiem | sałatka, kolacja | 20 | 2
+tuńczyk: 1 puszka; jajka: 2 szt.; kukurydza: 1/2 puszki; sałata/kapusta pekińska: 2 garście; ogórek/pomidory: 1 szt. ?; majonez/jogurt naturalny: 2 łyżki; pieprz
+- Ugotuj jajka na twardo, 9 minut od zagotowania.
+- Wymieszaj sałatę lub kapustę pekińską z odsączonym tuńczykiem, kukurydzą, ogórkiem lub pomidorem.
+- Dodaj majonez lub jogurt, pieprz i ćwiartki jajek.
+
+= Sałatka jarzynowa | sałatka, kolacja | 60 | 6
+ziemniaki: 4 szt.; marchew: 3 szt.; jajka: 4 szt.; ogórki kiszone: 4 szt.; groszek: 1 puszka; majonez: 5 łyżek; jabłka: 1 szt. ?; musztarda: 1 łyżeczka ?; sól; pieprz
+- Ugotuj w łupinach ziemniaki i marchew, osobno jajka na twardo. Całkiem ostudź.
+- Pokrój wszystko w kostkę z ogórkami kiszonymi i jabłkiem, dodaj odsączony groszek.
+- Wymieszaj z majonezem i musztardą, dopraw solą i pieprzem.
+
+= Sałatka z kurczakiem | sałatka, obiad, kolacja | 25 | 2
+pierś z kurczaka: 300 g; sałata: 1/2 główki; pomidory: 1 szt. ?; ser żółty/parmezan/feta: 40 g ?; jogurt naturalny/majonez: 3 łyżki; czosnek: 1 ząbek ?; chleb: 2 kromki na grzanki ?; olej lub oliwa: 1 łyżka; sól; pieprz
+- Posól i popieprz kurczaka, smaż w całości na oleju po 6–7 minut z każdej strony, aż w środku nie będzie różowy. Pokrój w plastry.
+- Wymieszaj jogurt lub majonez z przeciśniętym czosnkiem, solą i pieprzem.
+- Na sałacie ułóż pomidora, kurczaka, ser, parmezan lub fetę i grzanki z chleba. Polej sosem.
+
+= Sałatka z ciecierzycą i fetą | sałatka, kolacja | 10 | 2
+ciecierzyca: 1 puszka; feta: 100 g; ogórek/papryka: 1 szt.; pomidory: 2 szt. ?; cebula: 1/2 szt. ?; cytryna: 1 łyżka soku; olej lub oliwa: 2 łyżki; sól; pieprz
+- Odsącz ciecierzycę, dodaj pokrojonego ogórka lub paprykę, pomidory i cebulę.
+- Wymieszaj z oliwą, sokiem z cytryny, solą i pieprzem, posyp pokruszoną fetą.
+
+= Sałatka makaronowa | sałatka, kolacja | 25 | 4
+makaron: 250 g; szynka/tuńczyk/ser żółty: 150 g; kukurydza/groszek: 1/2 puszki; papryka/ogórek: 1 szt.; majonez/jogurt naturalny: 4 łyżki; sól; pieprz
+- Ugotuj makaron i przelej zimną wodą.
+- Dodaj pokrojoną szynkę, odsączonego tuńczyka lub ser, kukurydzę lub groszek oraz paprykę lub ogórka.
+- Wymieszaj z majonezem lub jogurtem, dopraw solą i pieprzem.
+
+= Tabbouleh z bulguru | sałatka, kolacja | 25 | 3
+bulgur: 150 g; pomidory: 3 szt. !; ogórek: 1 szt.; natka pietruszki: 1 pęczek !; cytryna: 3 łyżki soku; olej lub oliwa: 3 łyżki; sól
+- Ugotuj bulgur według opakowania i ostudź.
+- Drobno posiekaj natkę, pomidory i ogórka, wymieszaj z bulgurem, oliwą, sokiem z cytryny i solą.
+
+= Mizeria | sałatka | 10 | 2
+ogórek: 2 szt.; śmietana: 4 łyżki; koperek/szczypiorek: 1 łyżka ?; cytryna/ocet: 1 łyżeczka ?; sól
+- Pokrój ogórki w cienkie plasterki, posól i po 5 minutach odlej sok.
+- Wymieszaj ze śmietaną, koperkiem lub szczypiorkiem i odrobiną soku z cytryny lub octu.
+
+= Surówka z marchewki i jabłka | sałatka | 10 | 2
+marchew: 3 szt.; jabłka: 1 szt.; cytryna: 1 łyżeczka soku; śmietana: 1 łyżka ?; cukier: szczypta ?; rodzynki: 1 łyżka ?
+- Zetrzyj marchew i jabłko, od razu skrop sokiem z cytryny.
+- Dodaj śmietanę, cukier i rodzynki, wymieszaj.
+
+= Coleslaw | sałatka | 15 | 4
+kapusta: 400 g; marchew: 1 szt.; majonez: 3 łyżki; jogurt naturalny: 2 łyżki ?; cytryna/ocet: 1 łyżka; cukier: 1 łyżeczka; sól; pieprz
+- Drobno poszatkuj kapustę, zetrzyj marchew, posól i odczekaj 5 minut.
+- Wymieszaj z majonezem, jogurtem, sokiem z cytryny lub octem, cukrem i pieprzem.
+
+= Sernik na zimno z owocami | deser | 25 | 6
+twaróg/serek śmietankowy: 500 g; śmietanka: 250 ml !; cukier: 5 łyżek; owoce jagodowe: 300 g; czekolada: 50 g ?
+- Ubij dobrze schłodzoną śmietankę z połową cukru na sztywno.
+- Zmiksuj twaróg lub serek na gładko z resztą cukru i delikatnie wymieszaj z ubitą śmietanką.
+- Nałóż do pucharków na przemian z owocami jagodowymi, posyp startą czekoladą i schłodź co najmniej godzinę.
+
+= Jabłka pod kruszonką | deser | 50 | 4
+jabłka: 6 szt.; mąka: 150 g; masło: 100 g !; cukier: 80 g; cynamon: 1 łyżeczka; płatki owsiane: 3 łyżki ?
+- Pokrój jabłka, wymieszaj z cynamonem i łyżką cukru, wyłóż do naczynia.
+- Rozetrzyj palcami zimne masło, mąkę, płatki i resztę cukru na grudki, posyp jabłka.
+- Piecz w 180°C 35 minut, aż wierzch będzie złoty.
+
+= Ciasto bananowe | deser, śniadanie | 70 | 8
+banany: 3 szt. dojrzałe; mąka: 220 g; jajka: 2 szt.; cukier: 80 g; olej lub oliwa: 80 ml; soda/proszek do pieczenia: 1 łyżeczka sody lub 2 proszku; orzechy/czekolada: garść ?; sól
+- Rozgnieć banany, wymieszaj z jajkami, cukrem i olejem.
+- Dodaj mąkę, sodę lub proszek do pieczenia i szczyptę soli, krótko wymieszaj. Dorzuć orzechy lub czekoladę.
+- Piecz w keksówce w 175°C 50–55 minut, aż patyczek będzie suchy.
+
+= Brownie | deser | 40 | 9
+czekolada: 200 g gorzkiej; masło: 150 g !; jajka: 3 szt.; cukier: 150 g; mąka: 80 g; orzechy: garść ?; sól
+- Rozpuść czekoladę z masłem na małym ogniu i lekko ostudź.
+- Wymieszaj z cukrem i jajkami, dodaj mąkę, szczyptę soli i orzechy.
+- Piecz w formie 20 × 20 cm w 175°C 20–25 minut. Środek ma zostać wilgotny.
+
+= Ciasteczka owsiane | deser | 30 | 6
+płatki owsiane: 200 g; banany: 2 szt.; czekolada/rodzynki/orzechy: 60 g ?; cynamon: 1/2 łyżeczki ?; masło orzechowe: 2 łyżki ?
+- Rozgnieć banany i wymieszaj z płatkami, masłem orzechowym, cynamonem oraz posiekaną czekoladą, rodzynkami lub orzechami. Odstaw na 10 minut.
+- Uformuj płaskie ciastka i piecz w 180°C 15 minut.
+
+= Kisiel z owoców | deser | 15 | 3
+owoce jagodowe: 400 g; cukier: 3 łyżki; mąka ziemniaczana: 3 łyżki
+- Zagotuj owoce jagodowe z cukrem i 400 ml wody, gotuj 3 minuty.
+- Rozmieszaj mąkę ziemniaczaną w pół szklanki zimnej wody, wlej do owoców, energicznie mieszając, i zdejmij z ognia, gdy zgęstnieje.
+
+= Kasza manna na mleku | śniadanie, deser | 10 | 1
+kasza manna: 3 łyżki; mleko: 300 ml; cukier/miód: 1 łyżeczka ?; dżem/owoce jagodowe: 1 łyżka ?; sól
+- Zagotuj mleko ze szczyptą soli, wsypuj kaszę mannę, cały czas mieszając.
+- Gotuj na małym ogniu 3 minuty, dosłodź cukrem lub miodem. Podawaj z dżemem lub owocami jagodowymi.
+
+= Budyń czekoladowy domowy | deser | 15 | 2
+mleko: 500 ml; kakao: 2 łyżki; mąka ziemniaczana: 3 łyżki; cukier: 3 łyżki; masło: 1 łyżeczka ?
+- Rozmieszaj kakao, mąkę ziemniaczaną i cukier w szklance zimnego mleka.
+- Zagotuj resztę mleka, wlej mieszankę i gotuj minutę, energicznie mieszając. Dodaj masło.
+
+= Koktajl bananowy | śniadanie, deser | 5 | 1
+banany: 1 szt.; mleko/kefir/jogurt naturalny: 250 ml; płatki owsiane: 2 łyżki ?; masło orzechowe/kakao: 1 łyżka ?; owoce jagodowe: garść ?
+- Zmiksuj banana z mlekiem, kefirem lub jogurtem oraz z płatkami, masłem orzechowym lub kakao i owocami jagodowymi.
+
+= Kiełbasa z cebulą i chlebem | kolacja, obiad | 20 | 2
+kiełbasa: 300 g; cebula: 2 szt.; chleb/bułki: 4 kromki; musztarda/ketchup: do podania ?; olej lub oliwa: 1 łyżka
+- Natnij kiełbasę i smaż na oleju 8 minut, obracając.
+- Dodaj cebulę w piórkach i smaż, aż się zrumieni. Podawaj z chlebem lub bułką i musztardą lub ketchupem.
+
+= Parówki w cieście francuskim | kolacja | 30 | 3
+parówki: 6 szt.; ciasto francuskie: 1 opakowanie; ser żółty: 6 pasków ?; jajka: 1 szt. do posmarowania ?; ketchup: do podania ?
+- Pokrój ciasto francuskie w paski, zawiń w nie parówki, dokładając po pasku sera.
+- Posmaruj roztrzepanym jajkiem i piecz w 200°C 18–20 minut na złoto. Podawaj z ketchupem.
+
+= Papryka faszerowana mięsem i ryżem | obiad | 75 | 4
+papryka: 4 szt.; mięso mielone: 400 g; ryż: 100 g; pomidory z puszki: 400 g; cebula: 1 szt.; ser żółty: 80 g ?; olej lub oliwa: 1 łyżka; sól; pieprz
+- Ugotuj ryż. Podsmaż na oleju cebulę i mięso mielone, aż mięso całkiem straci różowy kolor, dopraw solą i pieprzem, wymieszaj z ryżem.
+- Napełnij wydrążone papryki, ustaw w naczyniu i wlej na dno pomidory z puszki.
+- Piecz pod przykryciem w 190°C 40 minut, potem posyp serem i piecz 10 minut bez przykrycia.
+
+= Indyk w sosie śmietanowo-pieczarkowym | obiad | 35 | 3
+indyk: 400 g; pieczarki: 250 g; cebula: 1 szt.; śmietanka: 200 ml; mąka: 1 łyżka ?; masło: 1 łyżka; sól; pieprz; ryż/kasza gryczana/ziemniaki: do podania ?
+- Pokrój indyka w paski, posól i oprósz mąką. Smaż na maśle 7 minut i odłóż.
+- Podsmaż cebulę i pieczarki, wlej śmietankę i zagotuj.
+- Włóż mięso z powrotem i duś 8 minut, aż w środku będzie białe. Dopraw pieprzem. Podawaj z ryżem, kaszą gryczaną lub ziemniakami.
+
+= Zupa krem z pora i ziemniaków | zupa, kolacja | 35 | 4
+por: 2 szt. !; ziemniaki: 500 g; bulion: 1 l; śmietanka: 100 ml ?; masło: 1 łyżka; sól; pieprz
+- Duś na maśle pora pokrojonego w plasterki 8 minut, tak żeby się nie zrumienił.
+- Dodaj ziemniaki w kostce i bulion, gotuj 18 minut.
+- Zmiksuj ze śmietanką, dopraw solą i pieprzem.
+
+= Jaglanka z jabłkiem | śniadanie, deser | 25 | 2
+kasza jaglana: 100 g; mleko: 350 ml; jabłka: 1 szt.; cynamon: 1/2 łyżeczki ?; miód: 1 łyżka ?; orzechy: 1 łyżka ?; sól
+- Przelej kaszę jaglaną wrzątkiem na sitku, żeby straciła goryczkę.
+- Gotuj z mlekiem i szczyptą soli 18 minut na małym ogniu, mieszając pod koniec.
+- Dodaj starte jabłko, cynamon, miód i orzechy.
+
+= Surówka z pora i jabłka | sałatka | 15 | 3
+por: 1 szt. !; jabłka: 1 szt.; jajka: 2 szt. ?; majonez/jogurt naturalny: 2 łyżki; cytryna: 1 łyżeczka soku; sól; pieprz
+- Pokrój białą część pora w cienkie krążki, przelej wrzątkiem i osącz.
+- Dodaj starte jabłko skropione sokiem z cytryny i jajka ugotowane na twardo.
+- Wymieszaj z majonezem lub jogurtem, dopraw solą i pieprzem.
